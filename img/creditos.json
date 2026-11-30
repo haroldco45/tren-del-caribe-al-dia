@@ -1,13 +1,5 @@
 [
  {
-  "archivo": "img/tren.jpg",
-  "slot": "tren",
-  "titulo": "File:Construction of the railway between Puente de Boyacá and Samacá in Colombia, Ramblai Tunnel Bona, km 156 (c).jpg",
-  "autor": "Almacen and/or Linder, J. A. C. Froup de Boisemont, Menucourt, Courdimanche",
-  "licencia": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Construction_of_the_railway_between_Puente_de_Boyac%C3%A1_and_Samac%C3%A1_in_Colombia,_Ramblai_Tunnel_Bona,_km_156_(c).jpg"
- },
- {
   "archivo": "img/tren2.jpg",
   "slot": "tren2",
   "titulo": "File:2019 Bogotá - Tren de la SAbana.jpg",
@@ -70,14 +62,6 @@
   "autor": "Zamircontreas",
   "licencia": "CC BY-SA 3.0",
   "url": "https://commons.wikimedia.org/wiki/File:Parroquia_Nuestra_Se%C3%B1ora_del_Rosario_de_Chiquinquir%C3%A1_-_Chiriguan%C3%A1.jpg"
- },
- {
-  "archivo": "img/puerto.jpg",
-  "slot": "puerto",
-  "titulo": "File:CFX en Esmeralda (19659175759).jpg",
-  "autor": "EL GUILLE!",
-  "licencia": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:CFX_en_Esmeralda_(19659175759).jpg"
  },
  {
   "archivo": "img/cienaga.jpg",

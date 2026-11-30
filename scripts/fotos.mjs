@@ -4,7 +4,7 @@ import { readFile, writeFile, access, mkdir } from 'node:fs/promises';
 
 const UA = 'TrenDelCaribeAlDia/1.0 (https://github.com/haroldco45/tren-del-caribe-al-dia; app ciudadana de Vibras Positivas HM)';
 const SLOTS = [
-  { id: 'tren', q: ['Fenoco train Colombia', 'Ferrocarril del Atlántico Colombia tren', 'locomotora Colombia tren carga', 'train Colombia railway'] },
+  { id: 'tren', q: ['Fenoco tren carbón', 'Fenoco locomotive', 'coal train Colombia Magdalena', 'Tren de la Sabana locomotora', 'train Colombia railway'], debe: /fenoco|colombia|magdalena|ci[eé]naga|santa marta|cesar|bogot|sabana|zipaquir|atl[aá]ntico/i, no: /construction|construcci[oó]n|18\d\d|19[0-6]\d|antigu|hist[oó]ric/i },
   { id: 'tren2', q: ['Tren de la Sabana Bogotá', 'estación ferrocarril Colombia', 'Colombia railway station', 'Santa Marta railway'] },
   { id: 'cartagena', q: ['Cartagena de Indias skyline', 'Cartagena Colombia Bocagrande', 'Cartagena de Indias'] },
   { id: 'barranquilla', q: ['Barranquilla skyline', 'Barranquilla Colombia ciudad', 'Barranquilla'] },
@@ -13,7 +13,7 @@ const SLOTS = [
   { id: 'riohacha', q: ['Riohacha La Guajira', 'Riohacha muelle', 'Riohacha'] },
   { id: 'monteria', q: ['Montería río Sinú', 'Montería Córdoba Colombia', 'Montería'] },
   { id: 'chiriguana', q: ['Chiriguaná Cesar', 'Chiriguaná', 'Cesar Colombia ferrocarril'] },
-  { id: 'puerto', q: ['Puerto de Cartagena contenedores', 'Port of Cartagena Colombia containers', 'Puerto de Barranquilla', 'Sociedad Portuaria Santa Marta'] },
+  { id: 'puerto', q: ['Contecar Cartagena', 'Puerto de Cartagena Manga contenedores', 'Port of Cartagena Colombia', 'Puerto de Barranquilla', 'Puerto de Santa Marta'], debe: /cartagena|barranquilla|santa marta|contecar|manga|colombia/i },
   { id: 'cienaga', q: ['Ciénaga Magdalena Colombia', 'Ciénaga Grande de Santa Marta', 'Ciénaga Magdalena'] }
 ];
 
@@ -45,7 +45,7 @@ async function main() {
       if (hecho) break;
       let cands = [];
       try { cands = await commons(q); } catch (e) { console.log('fallo', q, e.message); continue; }
-      for (const c of cands.slice(0, 4)) {
+      for (const c of cands.filter(c => (!s.debe || s.debe.test(c.titulo)) && (!s.no || !s.no.test(c.titulo))).slice(0, 4)) {
         if (usados.has(c.titulo)) continue;
         try {
           const r = await fetch(c.ii.thumburl || c.ii.url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(30000) });
