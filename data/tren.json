@@ -1,0 +1,133 @@
+{
+ "corte": "Datos revisados el 30 de noviembre de 2026 (hora Colombia).",
+ "corte_en": "Data reviewed on November 30, 2026 (Colombia time).",
+ "plazo": "2027-11-27",
+ "orden": "2026-11-27",
+ "cifras": [
+  {"num": 6.6, "dec": 1, "pre": "$", "suf": " billones", "suf_en": " trillion COP", "es": "costo estimado del trazado original", "en": "estimated cost of the original route", "fuente": "Findeter vía Valora Analitik", "url": "https://www.valoraanalitik.com/tren-caribe-nueva-propuesta-petro-para-construir-megaproyecto/"},
+  {"num": 13.7, "dec": 1, "suf": " M t", "suf_en": " M t", "es": "toneladas de carga al año", "en": "tonnes of cargo per year", "fuente": "Valora Analitik", "url": "https://www.valoraanalitik.com/de-la-espriella-ordena-realizar-estudios-definitivos-construir-tren-del-caribe/"},
+  {"num": 57000, "suf": "", "es": "pasajeros al día", "en": "passengers per day", "fuente": "Valora Analitik", "url": "https://www.valoraanalitik.com/de-la-espriella-ordena-realizar-estudios-definitivos-construir-tren-del-caribe/"},
+  {"num": 25, "suf": "", "es": "municipios en el trazado original", "en": "towns on the original route", "fuente": "El Heraldo", "url": "https://www.elheraldo.co/atlantico/2026/11/30/tren-del-caribe-una-apuesta-de-largo-aliento-que-entra-en-una-nueva-etapa/"}
+ ],
+ "etapas": [
+  {"es": "Prefactibilidad con Findeter", "en": "Pre-feasibility with Findeter", "f": "2012-01-01", "solo_anio": true, "hecho": true},
+  {"es": "Acuerdo Findeter + Bolívar, Atlántico y Magdalena para llegar a factibilidad", "en": "Findeter + Bolívar, Atlántico and Magdalena agreement to reach feasibility", "f": "2022-08-01", "solo_mes": true, "hecho": true},
+  {"es": "Proyecto congelado: la factibilidad no se contrató", "en": "Project frozen: feasibility was never contracted", "hecho": true, "nota_es": "2022–2026", "nota_en": "2022–2026"},
+  {"es": "Orden presidencial: MinTransporte y FDN hacen la factibilidad", "en": "Presidential order: Transport Ministry and FDN do the feasibility study", "f": "2026-11-27", "hecho": true},
+  {"es": "Contratar los estudios de factibilidad", "en": "Contract the feasibility studies", "actual": true},
+  {"es": "Entregar la factibilidad (plazo: un año)", "en": "Deliver feasibility (deadline: one year)"},
+  {"es": "Cierre financiero: Nación, regiones y banca", "en": "Financial close: national gov., regions and banks"},
+  {"es": "Licencias y contratación de la obra", "en": "Permits and construction contract"},
+  {"es": "Construcción (unos 5 años, según Findeter)", "en": "Construction (about 5 years, per Findeter)"},
+  {"es": "El tren rueda", "en": "The train runs"}
+ ],
+ "promesas": [
+  {
+   "quien": "Abelardo De La Espriella, presidente",
+   "f": "2026-11-27",
+   "es": "Que los estudios de factibilidad estén listos en un año como máximo. Se los encargó a la ministra de Transporte, Elsa Noguera, y a la Financiera de Desarrollo Nacional (FDN).",
+   "en": "Feasibility studies ready within one year at most. He assigned them to Transport Minister Elsa Noguera and the Financiera de Desarrollo Nacional (FDN).",
+   "estado": "curso",
+   "cuenta": true,
+   "fuente": "Valora Analitik",
+   "url": "https://www.valoraanalitik.com/de-la-espriella-ordena-realizar-estudios-definitivos-construir-tren-del-caribe/"
+  },
+  {
+   "quien": "Abelardo De La Espriella, presidente",
+   "f": "2026-11-27",
+   "es": "Sumar a Valledupar y evaluar extender el tren a Riohacha, Montería y Ciénaga de Oro, y conectarlo con el corredor férreo que pasa por Chiriguaná (Cesar).",
+   "en": "Add Valledupar and study extending the train to Riohacha, Montería and Ciénaga de Oro, connecting it with the rail corridor through Chiriguaná (Cesar).",
+   "estado": "estudio",
+   "fuente": "El Heraldo",
+   "url": "https://www.elheraldo.co/atlantico/2026/11/30/tren-del-caribe-una-apuesta-de-largo-aliento-que-entra-en-una-nueva-etapa/"
+  },
+  {
+   "quien": "Gobierno Petro (2022-2026)",
+   "f": "2025-02-11",
+   "es": "Cofinanciar los estudios de factibilidad del Tren del Caribe. A noviembre de 2026 el proyecto seguía sin factibilidad terminada ni cierre financiero.",
+   "en": "Co-finance the Caribbean Train feasibility studies. As of November 2026 the project still had no finished feasibility study and no financial close.",
+   "estado": "incumplida",
+   "fuente": "Valora Analitik",
+   "url": "https://www.valoraanalitik.com/tren-del-caribe-revive-y-busca-conectar-mas-departamentos-la-guajira-y-cordoba-piden-entrar-al-proyecto/"
+  },
+  {
+   "quien": "Gobernaciones de Bolívar, Atlántico y Magdalena + Findeter",
+   "f": "2022-08-01",
+   "es": "Ejecutar los estudios y diseños que faltaban para llevar el tren a factibilidad.",
+   "en": "Carry out the remaining studies and designs to take the train to feasibility.",
+   "estado": "incumplida",
+   "fuente": "Valora Analitik",
+   "url": "https://www.valoraanalitik.com/megaproyecto-tren-caribe-lleva-dos-anos-congelado/"
+  }
+ ],
+ "ciudades": [
+  {"id": "cartagena", "n": "Cartagena", "dep": "Bolívar", "tipo": "original", "lat": 10.391, "lon": -75.479, "es": "Puerto y capital turística. Punto de arranque del trazado original.", "en": "Port and tourism capital. Start of the original route."},
+  {"id": "barranquilla", "n": "Barranquilla", "dep": "Atlántico", "tipo": "original", "lat": 10.964, "lon": -74.796, "es": "El centro del corredor y su mayor ciudad.", "en": "The middle of the corridor and its largest city."},
+  {"id": "santamarta", "n": "Santa Marta", "dep": "Magdalena", "tipo": "original", "lat": 11.241, "lon": -74.199, "es": "Puerto carbonero y turístico. Fin del trazado original.", "en": "Coal and tourism port. End of the original route."},
+  {"id": "valledupar", "n": "Valledupar", "dep": "Cesar", "tipo": "anunciada", "lat": 10.463, "lon": -73.253, "es": "La sumó el presidente en la orden del 27 de noviembre.", "en": "Added by the president in the November 27 order."},
+  {"id": "riohacha", "n": "Riohacha", "dep": "La Guajira", "tipo": "propuesta", "lat": 11.544, "lon": -72.907, "es": "La pidió el gobernador Jairo Aguilar. El presidente la evaluará.", "en": "Requested by Governor Jairo Aguilar. The president will study it."},
+  {"id": "monteria", "n": "Montería", "dep": "Córdoba", "tipo": "propuesta", "lat": 8.75, "lon": -75.881, "es": "La pidió el alcalde Hugo Kerguelén. Se evaluará con Ciénaga de Oro.", "en": "Requested by Mayor Hugo Kerguelén. To be studied with Ciénaga de Oro."},
+  {"id": "chiriguana", "n": "Chiriguaná", "dep": "Cesar", "tipo": "conexion", "lat": 9.362, "lon": -73.601, "es": "Aquí se uniría con el corredor férreo que viene de La Dorada.", "en": "Where it would join the rail corridor coming from La Dorada."}
+ ],
+ "referencia": {"n": "Caucasia", "lat": 7.986, "lon": -75.198},
+ "ficha": [
+  {"num": 365, "suf": " km", "es": "de recorrido, como máximo, en el trazado original", "en": "maximum length of the original route"},
+  {"num": 160, "suf": " km/h", "es": "velocidad máxima de los trenes", "en": "top train speed"},
+  {"num": 100, "suf": " km/h", "es": "velocidad promedio prevista", "en": "planned average speed"},
+  {"num": 610, "suf": "", "es": "pasajeros por tren, como máximo (284 sentados)", "en": "passengers per train at most (284 seated)"},
+  {"num": 130, "suf": " t", "es": "locomotoras de carga híbridas, diésel y eléctricas", "en": "hybrid diesel-electric freight locomotives"},
+  {"num": 5, "suf": " años", "suf_en": " years", "es": "de obra, según el estudio de Findeter", "en": "of construction, per the Findeter study"}
+ ],
+ "ficha_fuente": "El Heraldo (30 nov 2026) y Valora Analitik",
+ "ficha_url": "https://www.elheraldo.co/atlantico/2026/11/30/tren-del-caribe-una-apuesta-de-largo-aliento-que-entra-en-una-nueva-etapa/",
+ "municipios": [
+  {"dep": "Atlántico", "n": 10},
+  {"dep": "Magdalena", "n": 9},
+  {"dep": "Bolívar", "n": 6}
+ ],
+ "carga_es": "El tren sería mixto: pasajeros y carga, construido por fases. El gobernador del Atlántico y presidente de la RAP Caribe, Eduardo Verano, insiste en combinar las dos cosas. Para quien distribuye productos en la costa, un tren de carga entre los puertos de Cartagena, Barranquilla y Santa Marta, y su conexión con el centro del país por Chiriguaná, cambiaría el costo y el tiempo de mover mercancía.",
+ "carga_en": "It would be a mixed train, carrying passengers and freight, built in phases. Atlántico Governor and RAP Caribe president Eduardo Verano insists on combining both. For anyone distributing goods on the coast, a freight train between the ports of Cartagena, Barranquilla and Santa Marta, linked to the interior through Chiriguaná, would change the cost and time of moving goods.",
+ "cordoba_es": "Córdoba pidió entrar al proyecto: el alcalde de Montería, Hugo Kerguelén, quiere que el trazado llegue a su ciudad, y el presidente dijo que evaluará llevarlo hasta Montería y Ciénaga de Oro. Por ahora es una aspiración política, no una decisión técnica: el trazado estudiado sigue siendo Cartagena–Barranquilla–Santa Marta. La factibilidad dirá si Córdoba entra. Si entra, el Bajo Cauca quedaría más cerca de un tren que nunca.",
+ "cordoba_en": "Córdoba asked to join the project: Montería Mayor Hugo Kerguelén wants the route to reach his city, and the president said he will study extending it to Montería and Ciénaga de Oro. For now it is a political wish, not a technical decision: the route under study is still Cartagena–Barranquilla–Santa Marta. The feasibility study will decide whether Córdoba is in. If it is, Bajo Cauca would be closer to a train than ever.",
+ "cordoba_fuente": "El Noticion",
+ "cordoba_url": "https://elnoticion.co/2026/11/26/cordoba-y-la-guajira-piden-sumarse-al-tren-del-caribe",
+ "no_confunda": [
+  {
+   "t": "Tren del Caribe",
+   "es": "Tren regional de pasajeros y carga por la costa: Cartagena, Barranquilla y Santa Marta, con posibles ramales a Valledupar, Riohacha y Montería. Factibilidad ordenada el 27 de nov de 2026 a MinTransporte y la FDN, con un año de plazo.",
+   "en": "Regional passenger and freight train along the coast: Cartagena, Barranquilla and Santa Marta, with possible branches to Valledupar, Riohacha and Montería. Feasibility ordered on Nov 27, 2026, from the Transport Ministry and FDN, one-year deadline.",
+   "url": "https://www.valoraanalitik.com/de-la-espriella-ordena-realizar-estudios-definitivos-construir-tren-del-caribe/"
+  },
+  {
+   "t": "Corredor Férreo Central",
+   "es": "Tren de carga de la ANI entre la región de Bogotá y Barrancabermeja, para llevar mercancía del centro hacia los puertos del Caribe. Sus estudios de factibilidad cuestan $102.609 millones y se entregan en septiembre de 2027.",
+   "en": "ANI freight railway between the Bogotá region and Barrancabermeja, to move goods from the interior to the Caribbean ports. Its feasibility studies cost COP 102,609 million and are due in September 2027.",
+   "url": "https://www.ani.gov.co/w/ani-firma-acta-de-inicio-de-estudios-de-factibilidad-del-corredor-f%C3%A9rreo-central-para-conectar-bogot%C3%A1-cundinamarca-y-boyac%C3%A1-con-los-puertos-del-caribe"
+  }
+ ],
+ "linea": [
+  {"f": "2012-01-01", "solo_anio": true, "es": "Arrancan los estudios de prefactibilidad del Tren Regional del Caribe.", "en": "Pre-feasibility studies for the Caribbean Regional Train begin.", "url": "https://www.elheraldo.co/atlantico/2026/11/30/tren-del-caribe-una-apuesta-de-largo-aliento-que-entra-en-una-nueva-etapa/"},
+  {"f": "2022-08-01", "solo_mes": true, "es": "Findeter y los gobernadores de Bolívar, Atlántico y Magdalena firman un acuerdo para llevar el tren a factibilidad.", "en": "Findeter and the governors of Bolívar, Atlántico and Magdalena sign an agreement to take the train to feasibility.", "url": "https://www.valoraanalitik.com/megaproyecto-tren-caribe-lleva-dos-anos-congelado/"},
+  {"f": "2025-02-11", "es": "Preguntado por el tren, el entonces presidente Petro responde en X que actuará cuando le entreguen el estudio de factibilidad.", "en": "Asked about the train, then-President Petro replies on X that he will act once he receives the feasibility study.", "url": "https://www.eluniversal.com.co/regional/bolivar/2025/02/11/petro-se-pronuncio-sobre-el-tren-del-caribe-y-yamil-arana-respondio/"},
+  {"f": "2026-11-23", "es": "El gobernador de La Guajira, Jairo Aguilar, pide que su departamento entre al tren. El alcalde de Cartagena, Dumek Turbay, lo respalda.", "en": "La Guajira Governor Jairo Aguilar asks for his department to join the train. Cartagena Mayor Dumek Turbay backs him.", "url": "https://www.chicanoticias.com/2026/11/23/601483/"},
+  {"f": "2026-11-26", "es": "En el Congreso de Infraestructura de Cartagena, Córdoba también pide entrar: el alcalde de Montería quiere que el tren llegue a su ciudad.", "en": "At the Infrastructure Congress in Cartagena, Córdoba also asks to join: Montería's mayor wants the train to reach his city.", "url": "https://elnoticion.co/2026/11/26/cordoba-y-la-guajira-piden-sumarse-al-tren-del-caribe"},
+  {"f": "2026-11-27", "es": "El presidente De La Espriella ordena hacer la factibilidad en un año, suma a Valledupar y deja abierta la puerta a Riohacha y Montería.", "en": "President De La Espriella orders the feasibility study within a year, adds Valledupar and leaves the door open to Riohacha and Montería.", "url": "https://www.valoraanalitik.com/de-la-espriella-ordena-realizar-estudios-definitivos-construir-tren-del-caribe/"},
+  {"f": "2026-11-30", "es": "La ministra Elsa Noguera se reúne con gremios y autoridades del Caribe. La financiación, con recursos de la Nación y de la banca internacional a través de la FDN, es el gran reto.", "en": "Minister Elsa Noguera meets Caribbean business groups and authorities. Funding, from national and international sources through the FDN, is the main challenge.", "url": "https://www.elheraldo.co/atlantico/2026/11/30/tren-del-caribe-una-apuesta-de-largo-aliento-que-entra-en-una-nueva-etapa/"}
+ ],
+ "autoridades": [
+  {"q": "Ministerio de Transporte", "who": "Ministra Elsa Noguera", "es": "Recibió la orden del presidente. Debe arrancar los estudios y cumplir el plazo de un año.", "en": "Received the president's order. Must start the studies and meet the one-year deadline."},
+  {"q": "Financiera de Desarrollo Nacional (FDN)", "who": "Estructura y busca la plata", "es": "Le toca estructurar el proyecto y conseguir recursos de la Nación y de la banca internacional.", "en": "In charge of structuring the project and raising national and international funding."},
+  {"q": "Agencia Nacional de Infraestructura (ANI)", "who": "Red férrea nacional", "es": "Maneja el Corredor Férreo Central y la red férrea con la que el Tren del Caribe se conectaría en Chiriguaná.", "en": "Runs the Central Rail Corridor and the national network the Caribbean Train would join at Chiriguaná."},
+  {"q": "Findeter", "who": "Hizo la prefactibilidad", "es": "Tiene los estudios previos y el convenio de 2022 con las tres gobernaciones.", "en": "Holds the earlier studies and the 2022 agreement with the three departments."},
+  {"q": "Gobernaciones del Caribe", "who": "Atlántico, Bolívar, Magdalena, Cesar, La Guajira y Córdoba", "es": "Las tres primeras impulsan el proyecto desde el comienzo. Las otras tres piden entrar al trazado.", "en": "The first three have driven the project from the start. The other three want to join the route."},
+  {"q": "DNP y Procuraduría", "who": "Planeación y control", "es": "Planeación Nacional prioriza la inversión. La Procuraduría vigila que se cumpla lo prometido.", "en": "The National Planning Department prioritizes investment. The Inspector General's Office watches that promises are kept."}
+ ],
+ "preguntas": [
+  {"es": "¿Quién va a hacer los estudios de factibilidad, cuánto cuestan y cuándo se firma el contrato?", "en": "Who will carry out the feasibility studies, how much do they cost and when will the contract be signed?"},
+  {"es": "¿El plazo de un año se cuenta desde la orden del 27 de noviembre o desde que se firme el contrato?", "en": "Does the one-year deadline run from the November 27 order or from contract signing?"},
+  {"es": "¿Córdoba, La Guajira y el Cesar entran en los estudios o quedan para después?", "en": "Are Córdoba, La Guajira and Cesar part of the studies, or left for later?"},
+  {"es": "¿De dónde sale la plata: Nación, regalías, gobernaciones, BID o una alianza público-privada?", "en": "Where will the money come from: national budget, royalties, departments, IDB or a public-private partnership?"},
+  {"es": "¿Qué pasó con el convenio de 2022 entre Findeter y las gobernaciones? ¿Se gastó algo?", "en": "What happened to the 2022 agreement between Findeter and the departments? Was any money spent?"},
+  {"es": "¿Cuántas estaciones tendría y cuánto costaría el pasaje?", "en": "How many stations would it have and how much would a ticket cost?"}
+ ]
+}
