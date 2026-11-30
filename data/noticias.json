@@ -1,11 +1,667 @@
 {
- "actualizado": "2026-11-30T20:40:00.000Z",
+ "actualizado": "2026-11-30T20:45:03.105Z",
  "items": [
-  {"titulo": "Vuelve a tomar forma el Tren del Caribe, para integrar la región", "url": "https://www.elheraldo.co/atlantico/2026/11/30/tren-del-caribe-una-apuesta-de-largo-aliento-que-entra-en-una-nueva-etapa/", "fuente": "El Heraldo", "fecha": "2026-11-30T12:00:00.000Z", "imagen": ""},
-  {"titulo": "De la Espriella ordena realizar estudios definitivos para construir el Tren del Caribe", "url": "https://www.valoraanalitik.com/de-la-espriella-ordena-realizar-estudios-definitivos-construir-tren-del-caribe/", "fuente": "Valora Analitik", "fecha": "2026-11-27T20:00:00.000Z", "imagen": ""},
-  {"titulo": "Gobierno ordena estudios de factibilidad para tren de cercanías que conectaría cuatro ciudades del Caribe", "url": "https://diariolalibertad.com/2026/11/27/gobierno-ordena-estudios-de-factibilidad-para-tren-de-cercanias-que-conectaria-cuatro-ciudades-del-caribe/", "fuente": "Diario La Libertad", "fecha": "2026-11-27T18:00:00.000Z", "imagen": ""},
-  {"titulo": "Tren del Caribe: estos son los departamentos que atravesaría el nuevo proyecto ferroviario", "url": "https://www.lafm.com.co/sociedad/tren-caribe-departamentos-atravesara-proyecto-ferroviario-418621", "fuente": "La FM", "fecha": "2026-11-28T15:00:00.000Z", "imagen": ""},
-  {"titulo": "Córdoba y La Guajira piden sumarse al Tren del Caribe", "url": "https://elnoticion.co/2026/11/26/cordoba-y-la-guajira-piden-sumarse-al-tren-del-caribe", "fuente": "El Noticion", "fecha": "2026-11-26T15:00:00.000Z", "imagen": ""},
-  {"titulo": "Megaproyecto Tren del Caribe revive y busca conectar más departamentos: La Guajira y Córdoba piden entrar", "url": "https://www.valoraanalitik.com/tren-del-caribe-revive-y-busca-conectar-mas-departamentos-la-guajira-y-cordoba-piden-entrar-al-proyecto/", "fuente": "Valora Analitik", "fecha": "2026-11-24T03:20:00.000Z", "imagen": ""}
+  {
+   "titulo": "Colombia da un año a factibilidad de tren caribeño que superaría US$1.600 millones",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOHpXUHpSQlc1bURpQzA5RTJDd1JfX3pDVnUwZTY5Z2FiOEFVS0hWd3dUMGxUUXM1dUd0RFVLTG1sVkdrS3YwZ3VlWmh3Z1QwaVdkZVhkZ1BLczBwUDBjMFdhVzg4NWV6RVJLcnFQTmVRb3A4aGFMZ3FaUVNEdDhiZUZqSnM5aEdzMTBGNVB2dUlqOXpDN044dG8wMHdaY2xTNXl3ajE5d0JCbUNERGYyYmdxTko2MnNkbW40?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "BNamericas",
+   "fecha": "2026-11-30T19:41:15.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Tren del Caribe: avances y el reto ambiental que exige el ambicioso proyecto",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUGJRODZvRkFPYkVQczQ1NjZtbkFpSEZYeTd1cWhsMmw5TTJ2dllLbUMtLTUtSjVEbVpIRzQ1bnA1VnlnTk8tdkFHQVc5eEN3Y1J4NUUzQTNwQ25RbTQyVnRYRVpVeDBCT2lyVDFwOFJmLTg5OWJXQmxwOHAwcHlPajZ1QWxMQnlKZjJfUm1nWDRwYWlKbWtmbXlEUXBoamtLNXI0dU5EMExiWXh0MFkwd1pLR3oyZnpidUJYX25n0gHLAUFVX3lxTFBLSzlnRnhncjU5MWVocHFPbVpfVFY2dHFHSlQzRVRFZ2NacGpaUHdfeGRqR3FZa0FFbm1nVXljT1hYWTM0TTFmbWdjVFZ2QWtuTTAydGJteXljLXpMZGp5VF9CNmJ5QUxDTUFwSW1sUUk4a2JybGprYnhDam1SLWJKa2hVczhRXzV0RTE0ZW00U0ExWmVFdkVTTWNBWmFJNUVhdDNOR0lpWFhGLTF0bVVKQ3RfRDdyZ0tlMGxqeU13RDhtdHdhUkVQbm1v?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Blu Radio",
+   "fecha": "2026-11-30T18:39:50.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Vuelve a tomar forma el Tren del Caribe, para integrar la región",
+   "url": "https://www.elheraldo.co/atlantico/2026/11/30/tren-del-caribe-una-apuesta-de-largo-aliento-que-entra-en-una-nueva-etapa/",
+   "fuente": "El Heraldo",
+   "fecha": "2026-11-30T12:00:00.000Z",
+   "imagen": "https://www.elheraldo.co/resizer/v2/CK23TYGCEFBJDH44T7AK5KIH7Y.jpeg?smart=true&auth=18607715aba76568dbf5f539beb193cdc5f9803369db57d19be4eba9d22d86d6&width=1200&height=675"
+  },
+  {
+   "titulo": "Gobierno estudia proyecto del Tren de Cercanías del Caribe",
+   "url": "https://www.diariodelsur.com.co/noticias/gobierno-estudia-proyecto-del-tren-de-cercanias-del-caribe",
+   "fuente": "Diario del Sur",
+   "fecha": "2026-11-30T07:04:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "'El tren se convierte en ferroducto': Transferport propone expandir La Dorada–Chiriguaná y financiarla con la carga",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYkQ0VWRaUEdGS3BPXzd4NnRHZHVoZFo4Y1dNSkJCY1UwTUxDYnRZSEp0ZDF2SU94dnNZV1g5WWtaaEpycFNsVVhBUEl6X3JPLTBOclVxazBrbWR1cTBESDFJeTdXZ1Jpdkw4YWFiU19KNzVpd3pOa3dMQlIwbE9aa1JCTFp0c0h3ZzdKLWp1U18xb0t2TDVFbnAxRlQyVWFKUE1kNm5qZEZ4UXhQRDRqaklvZ3JsdXNwQTJpcWNJOWdWSmtjZ182a0lESmpELUh4VC1ocDZGOTRjODc2SFhMREpuVzF2ek96V09DRHhtdnlfYkFuUUxZTXpfQkxLUzDSAYQCQVVfeXFMTW15d0RUbV9oX3Nwdm8yb084ME9jT1Z2WUM0UGdkampkMmlJd1pEUGxyeUd1eFd1eHAtdW1DSm56T3BsOHBIbEpISEVxanJuUmhjdVBXWm9pOFFkZFI1a1B3YmZBVFZ4NnVzRWYtdFpxaGhsSEc4cWxsejJ5N2hvUjFmVXRhMTVfclhmSFJEUlVYTTRqOTdEUGRjVGdEM3BUR3ViSTJDTWZzbWlQdTM3ckJ0dklvZ1ZtSmc2d0JycHJYaVpnOTBsQzdkSGtEUVJqWkpCZFNhekRmOWpJc2RHclI2MGR3ak5hRlNIb0RjODVpNWotay15WGlSQWo5UjVPXzM5ZFY?oc=5",
+   "fuente": "Portafolio.co",
+   "fecha": "2026-11-29T20:11:27.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "De la Espriella anuncia estudios para el tren del Caribe y cambios en las concesiones",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbnFOT1B2VWhiVjZFa3JrenlqVzZxM2hRb05RM2M2aE5jcklyckpwUDE3NzdwVnptY2RjS09NNE5BLVZZVy1SVHZWTExiUFYxNkFpV3BkNVFjZzJXQm1QMjdfY2ZrSm1rSXVqeUdab1dCRFJHLWdpYkEzWTBfY3dqMlV1U3pIazhpZDFRVzMwZm9FUnB5U19QeUl1Y2hGZ0k5Qkd4NkFTVVRjY0U0TVNCR3U4eGZFbE5YZXI1aTg4Nmt5aEVm?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Diario La Libertad",
+   "fecha": "2026-11-29T19:05:22.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Piden al Gobierno nacional hacer realidad la conexión regional por tren Riohacha-Montería",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTjk4UWNJYURaakRCRG1xak1uZEF0UGdhTjF1LU9fUWR6WmsxZlhTbGw4RUhvMjJ2SV9XeGdOLXRCcDY3d0xyU2t5eG43LUNnU2xVTDgyTmhNUS00WFFPT0Z5MEVhR3ZOeUgwaUtnQVVxREstZGI2bWVsNFl6WnRhTXZkeTBuYk9jTGI4WHpsaEpjSlBOTUxFZ0ZVd21ILXFidE1RQlZDclhPaWVna003WWV2WlE0endTT25sem9tWTRzRXNfOE10T0h6NDlqdHoyYTNYYmh4anFzY1Z5Ml9meFdLb2I2UQ?oc=5",
+   "fuente": "Eluniversal.com.co",
+   "fecha": "2026-11-29T17:14:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "¿Cuándo comenzaría la ejecución del Tren de Cercanías del Caribe? Gobierno fija plazo para completar la estructuración",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNTcyRjR0WS0wblNpbEUwNlZNZ0lSSXJtTkhpWXlLZG5nZ1NZYkNpbEVTLW82cWk2YlNwZFlxWUttTS1CZXVCenphcFdHZERJSHZnMUp0UTZkNzgzM2xCWVA1UUpDUkFuZXk2Y3V0VkZzLXM0bnpneEgwemMzdm9mbFBHa3ZVdHV1bTBTUkZ5R19UWkFqRC1nME9wZ29DemxORE5XdllLa1FNc2o0enZMZlZTU2otZGNuNFl2ZUZNN01WVWJtQXNGOUZ2X3dLUDRiYmZ5R05Tcw?oc=5",
+   "fuente": "impactonews.co",
+   "fecha": "2026-11-29T15:33:15.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Petro respalda el Tren del Caribe de De La Espriella",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN2d3TmFjVWM2ZF82Tk1LNl9YQW9uWVVhXzZIa1p4RjZQYnNqVEtMUGVoSFNSSjBSYUQzSm5RZWRzZlRsM3ptTGFrUFl2VTRzVFN4RVpQLU0wVGEwTW5BWl9VV1RRNno3d2EwUFhVbDRfeXNHYTYtT2lNU2poa1VRc1o0eHV2TlhuNU1TR2dMMA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Pluralidad Z",
+   "fecha": "2026-11-29T15:31:05.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "«No se roben las ideas»: Petro le reclamó a De La Espriella por el Tren del Caribe y el plazo de 12 meses",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaFhweVVJV042SHd6Q0dxZk52UE0xRjMzUzBIRUgxSk10WG1vTVR5ZXJTblBZdXZRamtSRklhdFVJUWlTUWFqUU54ZnZWSTZIeGpCZGwtNUJyV2gtWG1sbURRcWtQdmJNT2lRRHZxa2NEc1c5SG9NS2FoUE5DeUJKMUMyZGJkM2J3c3dpSjN3NXVSN1lIamYwUWdqQ1FjYnptd3JpR210T1duNlFiUkRoYQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Colombia.com",
+   "fecha": "2026-11-29T00:30:58.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Congreso de Infraestructura 2026: presidente De la Espriella anunció estudios para el Tren del Caribe e inversiones por $4 billones",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNaE9CcUN5dGduSzVoc2JBanBxTDJhVGstbFc5WjFQRlZUMW9HOGhEeGEtTnlaZDgwMnZiZVJVa0xsS1gwZGh3TVV1YmNpYzdGUnZTWkVPaXpaRms1Y3pDT0I3WWZfQzJxLU02ZWp0QmlPdGtPY19zcUtYU1h3cndHaHpSOU01OXByem4xQmRTVDlxZEJoY1NBdm9wdzVfOE9ULUZ0b2NvQkVHQmpkM3QtTnpzcV9rSnV0V3cwQ1hHUjNqdkpzR1Z6NFBQUGNKYlZiNjFkdUtXaXRwTWNzaU5wbks3WUpOMUhzSm50VHdSTlJQUi05NjVVNkxFN2k4WWxPeU1GdDI5LVpROEE2N0M4Nkdn?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "hoy diario del magdalena",
+   "fecha": "2026-11-28T22:21:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "De la Espriella propuso tren para conectar cinco ciudades del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMFc1YmJELUY0eWRpS0ZjelQ0LUtVQ05hamEzQmVXaU1YR3NtWVFvR1FmZjRCVXRXZnViSmtLdTd5YUJCNFpQeThHbWs4N0xtRW1WMVprREVtRjlrek5aUlpkUjlHUFlTelVHdWdkbEczMjkxMmNNV3RhazNYSGNlRnhZNlhTWEY5VEh1bS13Smc4MjFvTUNuMnREWW0?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "El Olfato",
+   "fecha": "2026-11-28T20:31:18.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "“18 meses no me sirven”: De la Espriella apuró a ministra de Transporte por tren del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZkdDVTJLUHgtaG9ZWFZia24xMlhCQkFzTmZ3RUdZbHZaRm5ETWJYM1R2UEdnUllkR3NCZHQyUkRyN1Mzd1BMaEFUZ1VNODFxb05ubWJISlVJQVZYLUVCVnlKeURjSVYtZ2JmYVJFdTJTX1NUZ0dPTWVQVkdHc1hpbWZaUGZ0Q3BackFyWWlENmRNNEw4S2owOVpyLXRhRXMwbnJxcThNNE1Hc3o2XzF2eg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Colombia.com",
+   "fecha": "2026-11-28T20:01:32.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "‘Sobre rieles’ el Tren de Cercanías del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM0tDWldiT2FKUjVYWlU3VFozQUlVS19tTGZNODlwTmZDcnZLdDhBVGlrcUdueElhcklWLUlZYk1PbnpsUW1hOXpzRDR1Zi1KTGVxNWN5dkRTWDRpd01KUjNOeTBrMmJBWkpSY0FOTzR2NGtCMWRZWkpSS2RjTkV1Y2lqM0R6S2dDYXg3R2NiWUY4ejBjSk1OZE1BN3dPb1U?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "hoy diario del magdalena",
+   "fecha": "2026-11-28T18:57:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Colombia mueve ficha con el Tren de Cercanías del Caribe y abre la puerta a las constructoras españolas",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3QyY0xvd0VpaE5ST0RKT2dUMUYzRzRtek9fbkJtWUlZa3gxd2RRQ2JtaVNBMkVtaC1uZUtNYnlwRHY5Z0xHUjdyYW5DUUtraWN4ZndhLVk4S09kNTRNVHY4RmpjTVExaUU4dUVMeUpGM3lSYm9xSldQMmVieDNhRWN6LXlxQ1lILTJJd04xMGw?oc=5",
+   "fuente": "MONCLOA.COM",
+   "fecha": "2026-11-28T17:41:59.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Tren del Caribe: tras 12 años de estudios, Verano dice que los gobernadores tienen listos sus avances para entregarlos a Abelardo De La Espriella",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPUTVvdzBsb3R1MWVmRVpETWV0cll0TXpxVHNoeG90NV8tLWg2Wk5GNEZWMUhod1NnRVZEWXVnZ2tlTzBMNlZKUmFENmtNSkQxSEtzMWxNbUdaUElGWklQek1vdU9Ebl9YazFqZUlfeVdSN3pfWFhoZTZraDYtWHo1dnluczVGcC1EVjVuUlRNV3RFRTR5aHZuYUY5S2JybnQ0ZEJLWURXZTNVWTNWMDJPR0M4bWxsM3NsREYtRFlTOXdSRGVrQXRjd0FJUkdpMHhfejc5dDBNaVJ5enFldktQNDBzdW1laExtSVZpRDdNRlY2eGFYaTA5cjEwZlBFaE1oQWxDV0Y0ZnQ2djN6RFhhUlY3b0ZEb0VOSWZVYnJZRHd2QVdu0gGqAkFVX3lxTFByZ09IT1hreXE5SlNwOXRjaERNaHhBdEFVa3ZhRjYtc2x3NUd0Qk10QVZBTzZRa25TclNwcnZlTlkyNDRYNHZvX0pIdmgtUTlnZi1NcEFYNnlvLVlZemd6TmdueHlyT2RBNXllSV9QVnA1Tjd3WTIyX2VlLTJIQUR5Ykd3empqbElTbVFPanZyWkxha2FJaVNvcVJfZTJlei1YQmdZdnQzbnhFR09MN3l0UGR4aW5QWjlKQkxxN083QktRMEZadzZQMGp2bURQS3o3M09QRlRNa1B2cUZPSXl0YXZyNVZDNHlxNnI1VmowNkRjQ2htTlgxOGsxdVBxYlh3VnBfWXdJcXJRWE15bVUyS3ZkeU9WSGdEZ3NhQjd0U1laYWZtMHFadFE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "El Tiempo",
+   "fecha": "2026-11-28T17:14:53.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Tren del Caribe: Gobernadores alistan avances para De La Espriella",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxZS1IX2xTTVpWWGtCY0hNbzNkdUYzRGppc0lucVpWa2V3MHFpR3M1b182ZWFPLXJmanVzcGZaZHRxcTc0WnloX2EyU3lSNWU0NllGY29Ic1hhaXh1Rk1sTC1rdWs1YkJwbFpUWkxTRUtCcVJKc1JLSA?oc=5",
+   "fuente": "Estrella Digital Colombia",
+   "fecha": "2026-11-28T17:14:53.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "«18 meses no me sirven, ministra»: De la Espriella pone plazo de un año para los estudios del Tren del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2VFR1d1aWJlOFRmanpNSC1NalotbFgwaEV6anByRDAwQTdxSG0zRmt5MVprXzB2T2ZMM2FNMV9ETmh0WFZ2N0NBZ1R4TnZZMHpySFZDT0w2dFlucmxENlpreVk2eU40dXRQZVlJbklGa0FWUmR3YzVnOHNXRUU5cXRlLVI4YXpZWlgzTkc5ZWQ1d1gyOHVWNC0wMHppTWFJME5JaVNsdEU1S3c5UVgzQ2JoOUJkTENhb0t5R3VKbW9yQlJ1VDVJMTNlVlVOdEVJb0ltODdQcFFoZzVwTy1n?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Diario La Libertad",
+   "fecha": "2026-11-28T16:44:52.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "“Doce meses para el estudio de factibilidad”: De La Espriella sobre el Tren del Caribe - EL INFORMADOR",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVTBsM29EZHhGTmNnV2dScUIxcWR1ekg1SDlBZnpaSGNhSno2ZEViYXVtdURydFJ3aVVVNEV2YTBKd3lBOVl0RzhHSG5mcFAwQmlHaUQtdlJ1dDlpS3NVNTlqbWhQcjhBQnFUUUJtLVFFVW51X3VoRF9xTmlTYURFUmdJVHV4MzVuc2sxaHhzZHFxdHFVbkxzMGh1VzY1VC1uRVdRd2ZyazViZC00TmE2bmV0dV9DanZNQnJ4WkEtY0xjeVpuZlRTU1U0U1RMY1R2VVFYSTI2amVjaWJTM043N205RnRIbTA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "EL INFORMADOR - Santa Marta, Colombia",
+   "fecha": "2026-11-28T16:03:24.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "El anuncio del Tren del Caribe volvió a poner sobre la mesa las diferencias entre Gustavo Petro y Abelardo de la Espriella.",
+   "url": "https://www.colombia.com/actualidad/noticias/tren-del-caribe-petro-pide-a-de-la-espriella-no-robar-ideas-614682",
+   "fuente": "Colombia.com",
+   "fecha": "2026-11-28T16:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "“Estamos listos”, Verano al Presidente De La Espriella por el Tren del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTmxjWnBZeUdYZWVOd29oN1BXMGU3UE1jOEpoY2JrNURyTUtQckM0bFZPS00tTXBHckRxYkRpWEJaQzFHSjN1Mjg0ZUdCS3dYbFEwWXJQVEV3YnlCQzV6dWs0THNtalhlZWdYUUFGLUMzYU1YalRqWWY5aFdYYUI4dVhIaXRwYUxrOUdydTY5eUlDNWdOeWJsNjZIaDJZLUFsVlRjeHNsbUk?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Zona Cero",
+   "fecha": "2026-11-28T15:39:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Tren del Caribe: estos son los departamentos que atravesaría el nuevo proyecto ferroviario",
+   "url": "https://www.lafm.com.co/sociedad/tren-caribe-departamentos-atravesara-proyecto-ferroviario-418621",
+   "fuente": "La FM",
+   "fecha": "2026-11-28T15:00:00.000Z",
+   "imagen": "https://files.lafm.com.co/media/news-images/2026/11/28/215150/render-del-proyecto-del-tren-del-caribe-que-abarcaria-6-departamentos-1200x675.jpg?w=1280"
+  },
+  {
+   "titulo": "Ciénaga podría convertirse en el enlace ferroviario entre el Caribe y el interior de Colombia",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSXZ0TmowZWFmLXBRX0lCWkZlc2Q0WnhPZ0RMdkdxa1RBVnlIWDNjX3ZyQUhhVzRFZEFuUW5FQWxUWUNLMDR2Vzk5RE1yVktIZ3RTZ1Q5V2ZxLVlibGpscm5oYXhReGlMc2h6dnhpNVUtbjV0T3ZtQ3NjZlp3eTFTSWVsdjJlVVhQd3hzMkMwb3FRa19zMEpYdGpIeHFDQTBPSHZxUHQya19CSkFZV2ZpNVlGa3dLa0tzczM5Q3FwWXNjR0ZDckd4Z29BR3d1cjQ?oc=5",
+   "fuente": "Diario La Libertad",
+   "fecha": "2026-11-28T14:46:43.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Tren del Caribe: Verano pide al Gobierno nacional que haga realidad la conexión regional Riohacha-Montería",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPczRCNEE3OWthYk5fMVpjU3B0dWl0WnE2LU9sVHk4NHNYY1QzOVp2Yy14YmEzb2hzb0V1aTRLN2lXZmY2YXk2RFB5VWE2a2FOUktsblJYbTVVNk5oOHZieXg3Q2JXalBCRlNyNnJ6bk9qZnhJTHdGS28ybWVhNTNKbmpaa2lMMVpQM29CMUxfa0VweExLUGw2VGpRV1RraHFpWC1nWXZiNHkweDJ6ZWl0dVQxOWdlMFctVGRWQkpTMk5VRGdUUzd6cDhPVktjeWxvRndqdzJmMFZTTXBUREFCZlJR?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Alternativa Caribe",
+   "fecha": "2026-11-28T14:31:38.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Presidente De La Espriella ordena estudios de factibilidad del tren de cercanías del Caribe en un año",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGZlQ2hzMFN3Q3pTbnNKai00ME9RakZRbS1LU0tQNUxsZlI3RVFzV3R6a0tCRVNuUVNsY3pJaERrUWJkTHlPY0dtalNzSEdWTVNoSEtzZUNteWdta0dwMUZod0E4ZnNBS3FaX0hQTC1HS1AtbXF1a0Q1ZUs4bVRPM0tfNnFMRFphYjR3ajhMdXliZWhORVZBOEZQRUxaVll0TU9OcTZsNU14QTAtaE42Z1VaRk13WlZIYUpjZnA2MGlOZ2lYNnhHNlU0UTVYZVMwOUl5YzE0dw?oc=5",
+   "fuente": "www.boyacadigital.com",
+   "fecha": "2026-11-28T14:01:56.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Tren de cercanías del Caribe: De La Espriella le exige a su ministra de Transporte estudios en un año",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zdDJsU3F2RU4xc0Z6d210QzA4bWFzUUF0T0IyMTk0WlVfYVRKS0RxZ01HR2RvRFQzX3BVT3ZYcTJDaWxlc3FjLTVTcWhiWi0xWjVxeXpyWmJ5Smw3MHlxRXM0YmxyMTRNWnFzQ1dERQ?oc=5",
+   "fuente": "Minuto30",
+   "fecha": "2026-11-28T13:39:18.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Abelardo ordenó abrir estudios para el Tren de Cercanías del Caribe y fijó plazo de un año",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ka19KWE02WjJSeTRrRzV3bHJ3ZlZxWUV6UnFnMVRpZkZDRkdmaURJNF9sMTVaZ2hneUVEbGVJWkk2SXdqaHpURw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Revista Zetta",
+   "fecha": "2026-11-28T13:20:10.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Gustavo Petro le pidió a Abelardo de la Espriella reconocer lo hecho por su gobierno tras el anuncio de estudios para el Tren del Caribe: “No se robe las ideas”",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOT1ZWazNnb0JWWTJmN0h5Vkp3aFV0NkpOU2RBTEhiQTVpOXRuMzd6Um5BTk1zVnliakxrZlZBekh3cUxPel9aU2lOWk9Ca1RLX2dORGo3dWhrb0k4ajlRdm1uemc5bEwzd2hFSUhZbFNSYmtkNUhEYzRNdTZuMEdTcUotMWFlYm5Cb2NLaGJSbF9DYlJkN0pqZVJMNUJtQTdQOGtaV3RuT0dYSzAxWjl4UlV1WTdDanVJU2x4bGJTY0JGcG94MkRMX2t3S0t4QXFld0tvYUxMOERkX21ERFdqOFQzRFY4TkdSZVFjbTZGWXl2eEZqMkdvZnBnNERxR0xKOXdZUUw2TzJ0OWRCLVc5ajlVdVR6Vzk4a2FxQUpIWE5CT2NaUlhOUElB0gHEAkFVX3lxTFAtUUNoMTZZNFhVaTNvRnpud3AzZmVIbWpzNVZTdVdmODNqdXJwMG5JYWdTX3BuejZjRkNJSUVEVjlOQms0MG1UdnMtc2dWeFVBRzdPQWxLdG4wVWg5NWJLa2loNjZQcFVWdWV3RjVGVkZiQmJOaVdYNnhyYkljQzV3NUxlSGxfMlU5Q3dVTl9fUWQ1dHdpS3ZSb2NHY0RJWW5ZODJ2a0lRRW5VU0FUX1hMTzZRbGtYS3R5NHF0QzdPNjd1elQ2MXBVZ0Y2NXVGQUtFbGhtRVpBbzBidTNPdk1BS0t0N3JJVnZqZUNSNmJXUnVzb2l6X2NoT0JYVTZwQW96OEtaTHVmYUUzT080eExaNHItZkRTOTNha09WSnJMOTM5RC0tSUp6SUs5V3ZoYlcwVzdabkF4RVNJbk5FbmlneUpoag?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
+   "fecha": "2026-11-28T12:35:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Con pullas a Gustavo Petro, Abelardo de la Espriella anunció estudios del Tren del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeUVhX0ZNY0Z5MmkyZzdrT0dzVm5uZ01UV2RFQWhmRVZsZnNmb0JUZHNIRzJ0VENFYzFUcGs1QVNQZUpxY2RBSFJ5bWt6VEFxTnNnbl9qM2lUclUzVnVSeUp4RzNfWmFER2RMMm9CT2ZKQmtTOEZzOWl4dDY4OENWS1FVT1F6aU9QNGw1UFIwVDRWVzBpR3pWckRyVjhiam9wbW9YQmJvdUdlLTJQWHUwclhaMURZeVdIZXF6SXJkMEZzbHhVWTZhaEFCa294TmQ1VlBz?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
+   "fecha": "2026-11-28T11:43:11.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "De La Espriella anuncia reforma a concesiones y tren del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcUkwWmxya0tSbzZwWG16MEI1dk5Wd2xDTGRKWGJQZ3cwRk4xMTJPTjVORURHXzM0ek9wTmNmQkhMOTZKTzlsMm1TT21oLXJhVVQtNUVDR0ZQSGVQRmdsTkpzU09jMG9UWm1LTXg0QTZMSnRjUXJGVDhhUGhOTnV5ZWtJMTktdm9OcmJmNXkzU2RIQ1FjMjZjZWhBU0hGYUMy?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "abceconomia.co",
+   "fecha": "2026-11-28T11:29:25.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Gobernador Eduardo Verano impulsa tren que conectaría a Riohacha con Montería",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcG5PVmtDeDI2U1F1Z29OemozNllxZ3NBV1BGU3h6Vnd3WFNGUjZIZFVwTmhlU3VJVlV1Z2hWa29kWEpzb3FVVW1LTC1SMnZpVm9QTUN3V3ByQU85RE9hSEo5YUJYNlIzeTlIQzlrcVZNWHQxZ1JKbVV6SEZubEFLTkJTNHExRkJOa2dPbVFIYVB4Nk15SVA2dW9aU2lIV1d4MHV1VXRES0FlSUZueHN5WFRn0gHGAUFVX3lxTE8ySHk4dnV0NGVYUEs1ckpMUVFOZnY4UWQtZmMwbDgycWN1dWsxMVNaT01pZzZldktLcnY0emNCM1NVQ2NYdW9JQzY0cmRlRGNXeEt3N2djY2hWQ051MzRXc0d3emJNRk9KOGZLMENyVGVxWkFzRkx3eXlaVzZSUWJ4QlpjNVR1MjM2VFBCR2d0Z3o5LWhKc2tlNVlvM0ZyNWNXVVdzY05pZUJlS2hvWjdncGVsZXdTeWw0ZlU3NHA5SWs5Ujh0dw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-11-28T11:01:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "¡Tren del Caribe conectaría cuatro ciudades!",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kRU9UYmcxUnBBdHNEVWR2bGhTRmRaLWxudHJKX2JFZkgyYVJIMENNVGtzMHJ2NUVMSnRBcjA5X1EzY0ZWWWt5cmJtTkpvRXVQUmU2X2FtUDdxQTdWNm1GalpQMUxYMGpOM01XZEpLOFFXWXhCbGhPcE9NMVlqUQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Opanoticias",
+   "fecha": "2026-11-28T09:44:30.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "De la Espriella rechazó el plazo de 18 meses para los estudios del Tren del Caribe y le pidió a la ministra Elsa Noguera reducirlo a un año.",
+   "url": "https://www.colombia.com/actualidad/nacionales/tren-del-caribe-de-la-espriella-exigio-estudios-en-un-ano-614646",
+   "fuente": "Colombia.com",
+   "fecha": "2026-11-28T06:51:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Presidente Abelardo de la Espriella ordenó iniciar los estudios de factibilidad del tren que pasará por Valledupar",
+   "url": "https://elpilon.com.co/judicial/presidente-abelardo-de-la-espriella-ordeno-iniciar-los-estudios-de-factibilidad-del-tren-que-pasara-por-valledupar",
+   "fuente": "El Pilón",
+   "fecha": "2026-11-28T06:09:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "El jefe de Estado dio la instrucción a la ministra de Transporte, Elsa Noguera. Afirmo que su objetivo “es conectar por ferrocarril a Cartagena, Barranquilla, Santa Marta, Valledupar y Riohacha”",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQUNJY2NzcmJsNGwwVVJRQWR1aEF5ckJWWjlPaEE2QjJmVDVhb1BxSXQ3Zi0xQk5XemdyZXFvcWxocG5JM193NndtcEZwN1k5RDJqQXZ4XzRYb3p6WG9xTHNSN1V5LUxTSUpObUVBempmMWlTS2NLZ2ZEUWJGX2JIZW1qMmhhdTQxUlVIUFJOUUwzRjU4am9JcXJvenp0bHZQcHV6azRucWZkXzhIczN2VjJ0aUJuQ3NBRl81Umw5cGo0ODhwdVZCSDY1NDdfbFZEWFpHa3FuYTVTN3dZQWJVenFrS2lldw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Facebook",
+   "fecha": "2026-11-28T06:04:58.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "¡Aquí está el ‘Tigre’ del Caribe! De La Espriella anunció el Tren de Cercanías que conectará a Cartagena, Barranquilla, Santa Marta y Valledupar",
+   "url": "https://lalenguacaribe.co/2026/sin-categoria/aqui-esta-el-tigre-del-caribe-de-la-espriella-anuncio-el-tren-de-cercanias-que-conectara-a-cartagena-barranquilla-santa-marta-y-valledupar/",
+   "fuente": "lalenguacaribe",
+   "fecha": "2026-11-28T05:24:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Tren del Caribe busca conectar a Riohacha con Montería y avanza la búsqueda de recursos para sus estudios",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVmg1b25PNG5BbVl1dnpldE1jNmRvLVJHRGktYmNEOEI0b2E2ZXM0WERUQWV3dEg3Mlg5TGNXVnhUd1pqWTZYcGp0TktFMTdvcU5yYXRHaHQzdU8wd1RNWmhucHlaQzhtd2RIbl9IOV9mQVVJWlhoMjZCTHlNaVlrS3NCZ1ZVYmFRQUhXTFBnOVYzNmdnM0RzWWVzQ3J1WThIaWs3VVVHdm1vT0hDNnF4Vk5mNVhiYmRkeHFBR0JjLWU4Wjc5SGJpNA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "LaVibrante.Com",
+   "fecha": "2026-11-28T05:04:03.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "ADLE ordenó iniciar el estudio de prefactibilidad del Tren de Cercanías del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUHg3V3BSeWd1LVN6ZGpMTzBrN0k2Q2VFM1RfMncwRVBjM1IteUxkTVlFRmdFZWFhbjc0N2QtVjg2N2RaeFpHVDd5RF81bHBSTWRGNm9VTnlhMkF4dFd3R3BPNXpwNXRoNUJ5ZHExNHoySkpqZHU5QTNOVno2UHQ4SWMxWEFpU3B3elNkdEM5N3YySkFtRWdxdE1RYXdGTDJSdlNFTDg0Qm44bUsxT2s2YWJBVnI5N2ZhWnZfbE1tcE9nM0xITnNJ?oc=5",
+   "fuente": "ELHERALDO.CO",
+   "fecha": "2026-11-28T05:03:26.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Gobierno estudia la prefactibilidad del Tren de Cercanías del Caribe para impulsar la movilidad",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZXB0Z1VNMkdBdU1xTTF6UklOcWtCNjZGdmdoQ0ptSldtamVuVDlBck9oYzVaVG4xYjBqaWhiYVFfVHFkLW94RW10R3gyd1VxVFVGc080U3BSbkR3MExRdlB4QnBOSkszbThBY3o3aHY4OFBGUE1LU1BzNkZTalJCVEhzZXV4U3ZjaXdYUXlHMUk5QjBKeUctY3JtQ2IwNGN2QkZCMkZjTXFZQnVqZlQ2eHcxWkU3VmllSkNVWk1jRllBUHhtUkduMGxtS1NBdUI5RUJTeVZ30gHWAUFVX3lxTE1lcHRnVU0yR0F1TXFNMXpSSU5xa0I2NkZ2Z2hDSm1KV21qZW5UOUFyT2hjNVpUbjFiMGppaGJhUV9UcWQtb3hFbXRHeDJ3VXFUVUZzTzRTcFJuRHcwTFF2UHhCcE5KSzNtOEFjejdodjg4UEZQTUtTUHM2RlNqUkJUSHNldXhTdmNpd1hReUcxSTlCMEp5Ry1jcm1DYjA0Y3ZCRkIyRmNNcVlCdWpmVDZ4dzFaRTdWaWVKQ1VaTWNGWUFQeG1SR24wbG1LU0F1QjlFQlN5Vnc?oc=5",
+   "fuente": "LaRepublica.co",
+   "fecha": "2026-11-28T05:01:39.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Abelardo De La Espriella anunció que iniciará el estudio de factibilidad del Tren de Cercanías del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbVFDMzhNOXhwUEduUnRoekZMQXNwMUJvSUVqcXQtLXoyWFdJTllSekZXdzBYZzdtSTNFNWg0ejU5ZkdhTUhJTm43bmdfS1QwOHFkQzBaRnNPQmcxMU9hYy05S2U4dmozYkU3TEJEa3Y0aUp0WDZfSFNKdDVxSmVpcHVBTDBGOVBmSmllbmRDQy05ZHdjZDVEaHNwMXU5blZTejdqdVpDQ19ienphOUVmdzVsZUtDNmh6ZDR5NldHc294X3NNU2RWcGJaMEk2MzlaSS1fQXdIUUlUTVF1VGcydTMxNkpwZHdzVmfSAe8BQVVfeXFMTmhNckhteTdTYWRPQ0hablpvbkZDTC1HRkpMUG5aMzJkSDVZVG9UVzNPMlROMDdSbzhqUHhQN1ZMQ3BhdVF0MVlRMGNweXlMNDFfcTZPbmxMbk5kX21XQ1Nhbno4akxmZFl0RUl2OW50Y3FIN0psazRmcUJnS21fajF5UWRhZko3eEpxQ0NjMmhHZGFYZUpYbHZKMlVsVzlsaXE3T3dHRFlSaWFpOFNGYUwzUWJYcHF6Vkt0WlJFYlAzbEY3d0hKTzNzOHNfeW84UDFfcFdwb1NWTkVwY1VLalBqaEQtM2xzWWFiVVFiN0k?oc=5",
+   "fuente": "Revista Semana",
+   "fecha": "2026-11-28T04:28:27.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Tren de cercanías del Caribe: las ciudades que busca conectar el proyecto que quiere impulsar de De la Espriella",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd1FTdFcxUnk3LThxMDRCbUVLVnM2eE52b2xqNnpIMjdEb1g2X0RZVVMwaDQtX3d0ZzFKcEpva2ZMWEM2dkVBdDdmdmd0Tzc4UTZUd3VfLVR4TmNEYVhoWXk5YTM1MzVUUEFXNVBkU1o2WVI4Y09tamRlMHFuS2lfZVR2SjlaUDN1UHB3VUJfN1dwamx6OVdrUw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "CAMBIO Colombia",
+   "fecha": "2026-11-28T04:27:34.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Tren de Cercanías del Caribe iniciará estudios de factibilidad",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObmhjdjhxMlloS3FjZ0tTZWxpeWVab0RNVDIzTmZYaWNtNmJ0YXdteFlKbzJoSUVrRVljUVlRZHF6WEsyaWJlSHE4T3A1dHZiUlBBbDR5ZDJzWTY5RlF4dkNBZWNtYy1ET3ZHN2ROdnhTNGdkcGpoMjZpdWJTRlgyQk5yS2M2LVdGeXVOU3paZFBzb3FXRkd6TDBUS1oza0NlNVJj?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "El Nuevo Siglo",
+   "fecha": "2026-11-28T04:01:06.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Tren del Caribe: Gobierno le da un año a Mintransporte y a la FDN para tener lista la factibilidad del proyecto",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVTNGdUg1cEYwV1JRYnl6MmUzZTBRbEw0aGF2U3JNWnZ5WWNEUG5UMG1UQmxTbnRrWUhITTBObXhrVk5vaHFEcDhuZnhTdDA0X2t2emE5elFiUnpCek9La253TkVfMDZGRU5nc1o4MFcyaEZtc0VfWFFlYllwdHY1SU9zOXRIOWdkWkpQS3BtOThfV3Rad0YzLWFINmtyUEYxYUpmUkdja25FdC1qUi1OWXF1ZzlRbzg3M011MUo5RmFMSEFsNWxpWHJ5QWkwazhHYlp2NEVtc3RiNHAzWlZPbENNc2htckItNmtvODRtSUlmdENzVXlzaURtdWjSAYICQVVfeXFMTk9wZ2JpV3oyQnlEcDlFbmFxNEV0WUJJN2FNb0RCVGRUWk0yaFVLMEQ4dEp0bk5JXzR6VkNHUEp5RnFYMjU4ZGlVYTFYNEZxWlAtdE1xUFBLeTFzSk52X3pZZ0RSa3BZTU9XX3h0NmdENjZua2xwZXhySFZjRU5oQVVwWk5sUmxrT21IWWhqeHc5WUdWMzBZblFRWlJlVW4zdFVPbmJkNlhJNnBkV2ZtMDBtMm5PM1hxMng3ci1nUDZHdk5YXzBiTE1LLVNSeXd6QmpBclpUZUU0clFCbWFsYmh1OUJxSFJZcWFrWDdiU2VvTVgzbGtoZkNkeWtGdkk4cEh3?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Portafolio.co",
+   "fecha": "2026-11-28T02:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "De La Espriella promete sacar adelante adelante el tren del Caribe y otras obras de la región",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDVCMjFUei0weThWdTU1bEpscUEwQmdhNG1ZX3M0dFZZcHFfcm5heE9QejZwWlFDdGJIdmM5OWcta0ZHclFISUNsRmtiOUR5Zy13TEFMU0w4T0h5bV9CbEpfU0h6SExMX2IxcnlyaTNpZVp3YlhILVNveW14WmVqUmJkZzhHeHJLWEdIa2p3TG5ja2ZFM0MzTkFQTDFLUXBtMU5HU204UGlHNFB5Zk1tZlFoVlBlTnY3R3liU19RTUJtVmFwVFRxSWRETWzSAdoBQVVfeXFMTWFCeHJiWVluMmdBNC04bFhYQ01IT2pmQ210TlJYZGFUcWpEM0p0MjQxeHBBMkFfV0RfRHE0em9CMHdyTEk4NlpDMTlydVpiOVJlaG5mcUtiTVZzTmQ2MjdCNG0tc0ZOMlRVUi1GRzZtaG5EaDRJOGl0b2M0bUZyeUFWYk1vNzVaN1RWS1Fqc0pYb2RVUUZvV1plZnNGUk00OVdiRnBhVHdFQ21Bb3RTT0NRZXdHenVyamZoOGV0S1hxdGlmdGtEZU1xSVJFcXNLSHZzMEtVaHp3bnc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Blu Radio",
+   "fecha": "2026-11-28T01:30:21.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Tren del Caribe hasta Montería: De la Espriella rechazó 18 meses y exige la factibilidad en un año",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaEhXQVNzUDU1aS1lQllzZnFtTnBhMVc4T2xjUUVKOGI3WVdnUFp2U2ZRU0x0RmJsc0tCVW5fMFBsTkZ4ZWpzVDI5cDI0cFlCeEUwTUFyV0FXc0FkOUpZekNTd2JTOENfTWN1M0RZRUVZeXpWbWRISDlydnhvY3dNeGRsOUhUWG1SRThuTmo1T3hVRlVBZmZsU0dTbU96VEpSRS1SVm13MWNOem9INGxVd043NVB2X0hZ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "LA RAZÓN.CO",
+   "fecha": "2026-11-28T01:11:18.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "De la Espriella ordena estudiar el Ferrocarril del Caribe y fija un año de plazo",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONlJ0Rm53Q0NtandIREkzV25KUzk0QmZ4WlRPSWNlN1A1WGtqNWhDU1hOZjZRZXljSE5EWVprTG92R0VfRUFEZjNDX3NCUHB0WGRfWTI5VTYxTUNGSjgzVzNUZUxjNURod1RQeUVKU3Fha2RmVHlYRTdNNmJmZURObk9rTTBSTEhacGlwS18xZnkxcHBadkxJTlRxbTJJdzVCb3NxTmZlakZmc3A0RFZSTzRUMmlKRXVMNi1ZUGhn0gHDAUFVX3lxTE10V0U1VVctVFU0M0djQWlzQ0kzNVFfcE5xQnh1cTgzQTlDODdjZUdULXJjS0p4R1RoMElzUjA4dEE5ZlhYVEphbWtiNmVtekNqdkpiaHFqNlFSWEpXMm1LbWFKUFAzazQyNDd0VnpoVENtLUMzVElTanFSbkROVnlmcXY5R2VfMEpiZ1llTWk2dnA4VmdFcnpmRHFHZmdVV3B6cHRqTWt4U0Q2VDBPeFM5anFrUkVtQ09tM2hRT0pRSVV0OA?oc=5",
+   "fuente": "Canal 1 En vivo",
+   "fecha": "2026-11-28T01:05:35.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Tren de cercanías del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ241YUEyNDFHVThETVlJVWU4ZE9ROTRCZE00bElzYklicDhBYUpDeEJSZU82Z3l2WHhGT1ZwMTA0NVd3ZEdEVmZSU3BMWDRDVl9rRlZlbm41ZWxNN2VpaVltWWVKYkxpbVFnbGFNQTFmZ0p1QWxlMkdoN0wtT293a2Zocw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
+   "fecha": "2026-11-28T00:51:36.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "De la Espriella pidió comenzar estudios de factibilidad del tren de cercanías del Caribe y lanzó pulla: “Lo que no se puede hacer son trenes intergalácticos”",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPajhJb2drVU85dDVTQ1NPaXdaeFM2UzgzX3ZXdnIxcUtDWXRsb1J4QmwzeXJoTTN4VTNvT3BjUG55bXJBVHlCX3NuNFVjaVY5TEZ6Y2dlYXlvajcxTm85M0RSNFVLMWFGb0V2c3g3Tzhmb2czWUpjamRrZHA1LUctSXY4U2Z4d1ZxUHpIZk1vMF9CTmlpOGdfcEl1ZXpKN1A5OThNbXp1T3poYmFhTk1rUG9ZVnBHTC05enE1ck5McGRRSVRkVVFZWTcwemdLZVpTSlBlaFhONnNfSHdTODUyV3VMbGFxQjFCYUVoeEYyMmlJMWgzNGhLTnFVM25UTW9lc1VmZDB2NWpXY3pXNG5wTGNaZ9IBrgJBVV95cUxPUVNBWWN3SFE2QzVmR2o0RjJOWGxzNU1DQTRnVTRJVkZhV0ppUm0yaGlmZUdPZG5FNVdMaGwxOFFYVUxWMEx2VEszN0p5UmljLTZqTFRFdFVJN2E2WVE0YzBTbHpMWjgtNEpmRWtVU1YtcEowbWt2Nmo5em5SSFRuekxLSnM3TktZU09YSHpXb01UZzBwN1ZycDBEaWdiMkZJMDFWTkxHaVhfVUhnekFRaDl2b0JxVDhjTkVPS095a3Z3cGcxaUVBREo5b0dhNTRoVFJVUlVwQXBwUlFKZjNCZlJZbkxGNHRVTmhEbGpLZXZvbnNvdkxNc2JOeENOd21MQlBMcmx2S1Nhbk1UbndGVzRZNTVBSGxHNV9PdFFmMXdnZGREVjZzeG41RlJfdw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
+   "fecha": "2026-11-28T00:38:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "De La Espriella ordena iniciar estudios de factibilidad para el tren de cercanías del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWUZsTW5CSDdidkNmTVU3Y09aa2JBOTFTSTBJS2t5dkE3VE1ub3VoNkhpZVVwY21rU1UwU1VsVTN1YTk3dEpEbWpROHl6dVZGZGZXR0lFZzZFQTJhci1CcFhabnMzN196dEVHWFBFLWVfdVF2YjB3Tno0bnpVN2JLeUNPNldZbmxzVlpBYVpTdXpoanNVWWJ5X1h0X0RjRS10ZEZHY2Jtd3l6LUFycG5GUndDaHM3STRhTVRwVlQ0am5udGdLcXfSAdoBQVVfeXFMTUllM0NXTTlCQnRsaFpzbzZfb0Y3bnNCRlVHOW5UbXNfcTFCTUMwWV9yOHpUN0VoOTRmRFVIY1JQSkRIR1ZHS3RsaVFGemdwbi1rRm40anlYc1c4Y05TdEY0SVRtMldKekRwY04zb2Z4TUxZZlVTTjNGQnlyWFRncUpkSDJKSHhDRVFJS0tsN0Z5NDVvd0E4Qm94ak5fMi0xOGVJSm5CZjNIUHF1VEdlNWtmSFhiMl9JRHRHMVlvUGJBV1JVMzYyY1RlRFkzLWNGZTdNcTFpR25fc2c?oc=5",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-11-28T00:37:15.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "De La Espriella ordena estudios para tren de cercanías Caribe",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3B1RGRFd2JaMmU3NEw4T0F4TEFweTg4YVJKaVhkTU1xbmNPcHktSzVfdFZ1M1BSOFJCeFFBRlZ2T1dLcFFhTjlLMUdNZ2tNcDU4ZnNQM2Y3UmxTeWJOSVdHZG9XcXlvcC0xQjFneXVvbEtxamw4Y2RUeGd3dC1xWE90ZlA?oc=5",
+   "fuente": "Estrella Digital Colombia",
+   "fecha": "2026-11-28T00:27:39.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Presidente De la Espriella anunció la puesta en marcha del Tren de Cercanías del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGpOUFJmLWpqTGllNXM1eU5OdzZBLXJKdnBkUnUzeDZFLXd5eS00azI0c2dtc0h4Qy1oNXZiWDdKWkZaTVdJWDFZTEh4RklSWjZSRlVJeFV4dmUtUkY3SVF6NHNXREotYk92N0lDYnV5NzF4Rngzc1JYc21HelV5aXZrMEtmN1BOcmxsS0hncE5rNnYwRjJsWDNjTFUtdlJLVW1oRnJadGlHcmhDb0FkcEZBUFJZb2hOeDlYZktfb9IB0wFBVV95cUxQMHQ1R1l4Zm4tZGdhUFl1UnZ2NUVwMFBQUUphOVNXdVNsa3ZkcW84clZTLVRxRzVVX3RUWEpvX1lMOHExcTZVZ3ZGaTBfUFh0MG9sNWFtUV91aVkxWFZEeGEySTVWRXRnR1lIMVM4ZVlkeF9fV195V3lreHE0WnB1Y3pfeVZINGZ0eVNZY1pkeklaaTZYR0VoV1MzU2FTdldLNlBjai1GZzZGZlBKTHZ6akRvOUFjQy1GTlJZWHZvWUdEb29KRkFMcmVjb0Z3bmtEQTBR?oc=5",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-11-28T00:27:20.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Presidente De La Espriella ordena iniciar estudios de factibilidad para el tren de cercanías del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMW5CTVZxZGl4UWdUeVNTUC1jaThWWFdfcy1ydUNLenRpM3lMMHZlQ1RENEtqd1FocHZoS3lLM0NZVGhKbUJUbU5jdWdDWUlhVFl3MW44QlliWWdjU19senl1UExiVWRrLWRGVzF1d2llV1RNdTJXcUtickU2MDJocHVXd1JQS3NMT0M1MWRrYUVvTF8tWnRIdDJRZVhHWm5ya25Sb1JUZ2dxYTBnb3lTSmwyT2VManVCbmRIYXY5MkpLb3JyVEZHTkVnZmk4YnF2b0pzd21OdTMyZlNicFNQWWRkbS1MYmliQWfSAe8BQVVfeXFMUFkydnIydUdoZ3B5cEtwWm8wUE1Ya2tVczB6aTM1MThSV0pRendHek1OZmp6UzRqdFdTTGJPYmFNb2pXZjVDaEJrOVJRSFhlMnRycjFseEkyWk1MRWNKbGZvTTN6Vkp4UjhsRmhKck02Ym50MHpYZVFzdGQwOGpsbmFFbTBzdllFMjZ5dHAxUVQzV09NcHZGX0hndFVOcWNqQnhxNGtoRUV1ci1ONUh2UW5Rc29yNUk5VEhQTVhmY2tDT2tNWV9GbktURXByV2I0OVNBcFdoS0gwZDFuYnpXcHZtb2JKSnN2elZMSC1OSjA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "El Tiempo",
+   "fecha": "2026-11-28T00:21:44.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Atención | De la Espriella ordena realizar estudios definitivos para construir el Tren del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUDYxSmplaW5idzNXOWRIV3FVYnByUkYwSUtCdWk5RmR3T1ZDR081dzNPbEs1aV9kZW1DRXF4empLNHEtbi14S3FyNFQtSGpOZUgxRXZvQ1M0bDdzRFl1amZ1aDBDR09IU2ppS09adHJUWl9QXzQzWDlSN19WelFTa3BrV0VPVVNMY01BTWN4NzJlekxjZHQ4NU1mWUI5U3ZTNjBHUnRVWF9OVXNtQS1B0gG0AUFVX3lxTE5veDRudTU3TkZUVmFBQnF0ZmZ3X3hXeXNBckV2M2hlVlAwNXJ4ak9oTVgzMTloV1c1WklkNGFkWHFnZGRWNWxBOWMydkM4emNkR3hfSjQ3YnBobGp0UmE4bURDY3d3aVNyMnhTVi13bjV3aDRVWFd6eEJhcHlKMmREeGJ5MVo3TnFGdjgzSHBqRkhTV2dJdFQxczhYNUwtWThXWExpWXRyS1V1S3RyU3lwU1pHcw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Valora Analitik",
+   "fecha": "2026-11-28T00:20:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Gobierno iniciará estudio de prefactibilidad del Tren de Cercanías del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeVIwbW9zdEloWmdfckhPMmhGOXcxWEptYl81SE5OV0RCeXNJODIzbkF1U1ZrYW4wR0Ftdzdmc0xZMlN2Rkh6T29UbXdKZXJSd3gzMFJmZVFjUnVrNHRFUzRKaHBIdHh1WlhnWjI3V0VjZk9DR1hVMzZfYU04Z19CZjJ5eFhmWnZza1ZXXzBzb3J6YXpQT24ySEdlRHVYaXdyNGc3SDV3NFNOUTFfcDdlYXh4QUdfbl9fS0p5ZFFn0gG-AUFVX3lxTFAyLVlvNUhmRnJaS3lXc0ZrTFVuY1hNZHhqS0F4Sy1vV21XaVpvQkpVXzJRdjk4QVlKQnNfTm5zMGxWaUdmaG44R2M2ZzdTc21zd1JldnNYN05US0NoU1FmbU00MFpxSThHY05nVElsdXFCcUpaYlZfSjBwMTVMREN5cmRFdmNuaE43T1pUanhVdUFMVjhmNDJDSDlraEZaWC1NTWJzQVBhNnQzYUstemdDMkxRRWNsLV9nemlmTVE?oc=5",
+   "fuente": "LaRepublica.co",
+   "fecha": "2026-11-28T00:17:51.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Caribe colombiano tendría Tren de Cercanías que conectará Cartagena, Barranquilla y Santa Marta",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMEVaVFVUODRJWm5XNWRGZy1RTk5tSnhqSnBoZ1BZajVLcUYwMWFSNFpPYnNFS0RxcTZWRHBheEp0ak55Z3c1Rl9UTU8tajFVVU5wc1JmbHFrRGg0ZU5weUljRjY1V3NvUm5pSTMwb3BucllBMU12dmpILVlMdlJES3RBQTlIQ1p5VEI5cXBLODhfTHRhLXVHemJDLURpUVg4MDc3dkpHWVNyNWJoNHV5eA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Minuto60",
+   "fecha": "2026-11-28T00:08:54.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Tren del Caribe: impulsan conexión ferroviaria entre Riohacha y Montería y buscan financiación nacional -",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYmp3Y01qQWNHYjhZd3lOTk9UU0IyTUM2dzM3VVJWaHdJVGtQclhjbUs2b0VCSWxWZnBEOWdmSlZTWXBtVkpmblJOdmZmZWlnLTZNY2FZcVRKR2l5TTZscjhob2FITkRQckJweDAyQ21rWjd5dE0zQTNnV3VPcjNDQUxzWGVZeTc0U0VFS0tPdVUzUWdIOUlmUlFqRF9HRVRvT2RQQ2JYRHkzaTI5VWFPVURKUklnbnVxWmk3ampPeVltX3Q2cEZQTEZBZlJuTE5oQUNacXdZekLSAeABQVVfeXFMTmVGVGV1OTRoanlMSEZRNHVoendsQ2RfUlJhQjEtYWZwUWtydDJHMWE5cy1XNFlSbkdYTTJfZ1NNTWNtN25SX3hzaFZwVzZuZVVFaG02N251aFpRc1hGalRtdDFmQllSSU1NUFhJWXItS1ZxamlIM1BnWjhqWHB2bHdkVmZ2TFQtcVZJTm9mMG9sdE8xajNWOXhjNzF2VTBmeG1UWGNtR281dEFITzdIQUFBUTF6S0tZY0NGWkNIQmpISUNKMmEwM0ZVdHpTUzA3QmVwWnVSMDhELXpFVDJ3UHU?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Emisora Atlántico 1070 AM",
+   "fecha": "2026-11-27T21:59:40.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Montería sigue en el tren del Caribe: Kerguelén confirmó que la ciudad quedó en los estudios de factibilidad",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1BBbnhWVkxyVF9lQWRDZVpRLUJBaWdjOXRiQWdHY3BPR2hFVXFTWGh2YkJveFlTTUhwNUM4SGZRZFdqemZVZ2VGUlhCdmhiclFycUFvMXdkRlZMaVM2b3VVVVZ0cHAyNjlScXNBS3BzdGhnWXBKMEM4SWxSODdPNTR1STNSc1pITy1kT3NFM0t3NVRkUFlVOWRqZ2hDc21iR1dheU4tZUdxS0NlVmF5bnhoaUlmRzFNSEtiZExWSE1DVFNhVEE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "LA RAZÓN.CO",
+   "fecha": "2026-11-27T20:49:22.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "De la Espriella ordena realizar estudios definitivos para construir el Tren del Caribe",
+   "url": "https://www.valoraanalitik.com/de-la-espriella-ordena-realizar-estudios-definitivos-construir-tren-del-caribe/",
+   "fuente": "Valora Analitik",
+   "fecha": "2026-11-27T20:00:00.000Z",
+   "imagen": "https://www.valoraanalitik.com/wp-content/uploads/2026/11/Abelardo-de-la-Espriella-Tren-del-Caribe.jpg"
+  },
+  {
+   "titulo": "Gobierno ordena estudios de factibilidad para tren de cercanías que conectaría cuatro ciudades del Caribe",
+   "url": "https://diariolalibertad.com/2026/11/27/gobierno-ordena-estudios-de-factibilidad-para-tren-de-cercanias-que-conectaria-cuatro-ciudades-del-caribe/",
+   "fuente": "Diario La Libertad",
+   "fecha": "2026-11-27T18:00:00.000Z",
+   "imagen": "https://diariolalibertad.com/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-27-a-las-7.27.26-p.m.webp"
+  },
+  {
+   "titulo": "De la Espriella solicita estudio para tren de cercanía del Caribe",
+   "url": "https://uruguayaldia.com.uy/de-la-espriella-solicita-estudio-para-tren-de-cercania-del-caribe/",
+   "fuente": "uruguayaldia.com.uy",
+   "fecha": "2026-11-27T17:41:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Tren del Caribe sigue tomando fuerza y avanza en la búsqueda de financiación - EL INFORMADOR",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQ0NpZE1ET29PNmZJZGFnYU1PZ0hGNF9zUWFjY0NMalFNclFWTlNlMkEtU2F0X0pqcjFoR1NsekNmcnJZdjNjN255dGVuX1RncE9DeGpkSWlONExrMFhJdWh6WXFtUWNtN0R1LXV4SjB1TE5maFotYUoxcy16R0k4UzUzNFhJNFJ2TnR1YVB0cExCZ3VFZ0NVdmpmX3diMDdFdEdGQWhVczFGMlFGbDNEOXFnc1E5TFNZT1JnTGd5eHZLWC1TdmRxamxPTnFCaDd4aGFpa1BQY3RWdXJlVUFGODhXLVo0RElf?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "EL INFORMADOR - Santa Marta, Colombia",
+   "fecha": "2026-11-27T17:30:58.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Piden al Gobierno nacional que haga realidad la conexión regional por tren Riohacha-Montería — NoticiasBQ",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBLOUg4eDVoSlB3LVRzeHY1Z1lZc2VlWVYzQmduTlFjc0V0cUhEckt0RmZtN19yS0lXaUlj?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Howl.Link",
+   "fecha": "2026-11-27T14:35:43.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Montería se enfoca en Tren Caribe y Plan Maestro de Drenaje",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQczhSYWhOVXBJVXBMeVBFU3BJYVh4TzRfY0xfdDRZTWFIZndRWlRfcTRNamtseGtwSDlUa1ZZdlVreWlKR0NPdmtVNnZBR2dkRUM2Z1hxS1JxWkNUZ25jQ2k5SzFMVW4wQWxaNzJCTHhjTTROOE1vbE8tS2RoVWlBSkl6WUExck5qcWZDdE9uR1RhLUZfN01rRkE3Q1V2N0wxcnA2RHo5TkZQZw?oc=5",
+   "fuente": "El Meridiano",
+   "fecha": "2026-11-27T11:42:26.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Montería suma recursos internacionales para su drenaje urbano y logra entrar en la agenda del Tren Caribe",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XS2Rkd3lpWWxJcnZuSkN1VHBmNUZ0MXFBMjFzek5NZnFKOUJ3U2JlRFRCN1BQTzdaMC14MFVYNkQ2U01FcXNFNm9vUWJaUkxKODM0X1hOSEV6ZXpXd0hiV1NMcXo0eE80V2dR?oc=5",
+   "fuente": "Chica Noticias",
+   "fecha": "2026-11-26T22:47:52.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Montería se integrará al Tren Caribe y recibirá €250.000 de GIZ para los estudios de drenaje de Monteverde",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYWN3MkJaZmdjUENUQUN0dkVDU0pNRTNrQ3lPVDVDNEF0QUVqd2tBUmpQcTNPeW5pa0hKYldQLTRpaGE3UVFhY3BaOVpYUmRmSDJDU2ZXcDhfc05Ed3FreXVfYl9vTEQ4SW80SFVTMFZLYTA1TXRFc0E4NzVQTEFsVG5NdDdURGR6aWNOY3lvRjlaYV9DN2tlZDdud0M2b0huSWxyYXBnXzFrOXQ2SDlKM19IUFZvMnIxMFlZMHctdFc1X1lfM1ZuTTc1ZzkweFBicGZUeHdRUUlJMkg1a1pwU3o3Ymk?oc=5",
+   "fuente": "ELHERALDO.CO",
+   "fecha": "2026-11-26T20:46:45.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Hugo Kerguelén logra inclusión en el Tren Caribe y gestiona recursos para el drenaje de Monteverde",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85RjU1aThjQUw0Q2xBalBPbmVpY1VsYi1uNlV6REREelZQTk01RGZiY3lZRGYwQWVtaGg0N2tZeUZYdUVRdGl3ZHN3a2t0Q21SR245QlhvQ190SGNvaEFWTFI1VVFzcmlsWjVSa0tnSQ?oc=5",
+   "fuente": "Chica Noticias",
+   "fecha": "2026-11-26T20:42:32.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "La carga minera de Córdoba, el argumento clave para que sea viable la extensión del Tren del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORjVJT3diajhSakhoRmpHc05aQ3BjNjZTY2d5SWdLOUhTZ3ctaS1WTDAtaTRpVzVYSGlnQjZONjZKcWdoY3k2M3JIUGRrdHRMQjkxUGVrckZ2blN3Tm5XczRIbjVCYU9Eb3ZuNmwxWjRPMHVHSHA0anZYMl9ycUtQWVUxdUNuM0FSYUVpLU5FR2t1a3EzRHh3UGI2aVdpTGJLdXNfS25QUGJfZEJrak1zUmFVSHJUQTltY3c?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "LA RAZÓN.CO",
+   "fecha": "2026-11-26T19:37:34.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Montería entra al Tren Caribe: el corredor férreo dejaría de limitarse a Santa Marta y Cartagena",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVlJlZ1ppX3lKMHdBWERtZkpfeUF3QU9ZZklHN3lLejdkUFExTGV1ZW5hbWpEaU5ZLXlOU0d5T2NVSXNNREg5M2JWN2o1Tm5KU3NheF9lWFRLTmRSUWZ6MWRlVWh6cXBjaS04N2VITDNnSTJyYWowcVhlcXNodzBGTkg1NXl5MHVRVl80OVBJa01sRFQ5bERtR0dlV3hpWUhnOFRwT3NPSVpqSVRfX3hfc3BtMnI5QQ?oc=5",
+   "fuente": "LA RAZÓN.CO",
+   "fecha": "2026-11-26T19:17:36.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Córdoba y La Guajira piden sumarse al Tren del Caribe",
+   "url": "https://elnoticion.co/2026/11/26/cordoba-y-la-guajira-piden-sumarse-al-tren-del-caribe",
+   "fuente": "El Noticion",
+   "fecha": "2026-11-26T15:00:00.000Z",
+   "imagen": "https://elnoticion.co/wp-content/uploads/2026/11/nt-feat-tren-caribe-clean.jpg"
+  },
+  {
+   "titulo": "Alcalde Hugo Kerguelén logra que Montería se integre al Tren Caribe y anuncia un aporte de GIZ para los estudios de drenaje de Monteverde",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPZXc0UkY2d0tzQ3VzVFVkanVERVJPcjk0ZS1JdTN6RTZnUWtwOWNabzMtbS1tal8zcUlEb3RZbFBySGR0QTJRQzljVTU4aWxlMXZCSHdrM1JXTndMeVFsN1JmY3JkRGVfQmhtZHpwMnBjenZxbkZGOTE3M3dwNWJiTEZsWGN1S2o2Sk1DZDhVbExPN195Wl9hV2FQalNDWGRwTVRmbExKSkRVd2lYdGdNSEVjRWhaZ0RZb1ZTMnhSMjZJLVVobnB2RTU2QUVRQWZQcktSMGwwdDhTR2Q0LXQxcG5ZRng0emwtNjNYNXZBa25yTWVndWVGRUdRMlBDdS1jX1Y0U3RoSDZZMzB2ODdkbDFlNA?oc=5",
+   "fuente": "Alcaldía de Montería",
+   "fecha": "2026-11-26T05:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Corredor ferroviario La Dorada-Chiriguaná logra cierre financiero",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBId2ZOWWR0aHBKZ19kZjBLcnVMYWxPYUhVR0hPdWdPd0JDU0NUbUhPVHhWYVlTM1FjVXprMXBzVDZlYXdadDBhdmJHc05kNzBoQzZrOGoyQk5uMFFMODV3OHpMZmw3TkcwelhuSC1yUWdjb01ic21GUHln?oc=5",
+   "fuente": "360 Radio",
+   "fecha": "2026-11-25T22:47:36.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "La Dorada-Chiriguaná: el proyecto ferroviario que busca conectar el interior del país con los puertos",
+   "url": "https://360radio.com.co/la-dorada-ferroviario-interior-puertos/237077/",
+   "fuente": "360 Radio",
+   "fecha": "2026-11-25T09:48:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Que Valledupar se suba al tren",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxNHBkVW1rRmVuRDlrb01iTU5tLWpLekdfREgxdUd5ZWJxeEl5c0ZwWlJTdVM3Q1V5d2xUTUlfMUEzZmZzbTBsRm5KbDJOd01icEs5TGFTVnY3NXpQcVVBS05qam9KTEZyZjdYT3JB?oc=5",
+   "fuente": "El Pilón",
+   "fecha": "2026-11-25T01:14:17.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "La Guajira pide ser incluida en el megaproyecto Tren del Caribe",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLWJ1VGlwa2tTdnNhVXItSWtoQzgxZ2NPZm9pR0E2ZjJlVzBpQUdVQkhzN1c2Q3VpeTdwUlJyU181elJRczU0QVh2VDBkV2xKTWdlRTQ5eXdsbm55MTZPaTZYMnFMYmNqZkV1TWtqVHhRMUdYMld5T1E4bXBBcEVrWVA3d19NamtpWGR6eXltUkpMdm9iWFRIYnE0Z01nN2lfOHJjNzhyUQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "La Guajira Hoy.com",
+   "fecha": "2026-11-24T11:40:12.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Megaproyecto Tren del Caribe revive y busca conectar más departamentos: La Guajira y Córdoba piden entrar",
+   "url": "https://www.valoraanalitik.com/tren-del-caribe-revive-y-busca-conectar-mas-departamentos-la-guajira-y-cordoba-piden-entrar-al-proyecto/",
+   "fuente": "Valora Analitik",
+   "fecha": "2026-11-24T03:20:00.000Z",
+   "imagen": "https://www.valoraanalitik.com/wp-content/uploads/2023/11/Tren-del-Caribe-1.jpg"
+  },
+  {
+   "titulo": "Kerguelén pide estirar el Tren del Caribe hasta Montería y Dumek le da la bienvenida al “sueño regional”",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUGFGVHV4TnZ2djhmVGVsTVdaWmV1clFwUWYza1NzMm9kWVNlcThhQmI5dnZELU5sV3haTldXRzV1VjVMMHpGSENIUkM2TDJ0TkdlalNqd05ZcXpjeGxzNU1WYUlNMDZJMVJlOU9ac1NxdHdRT2NjTmtVUG85aDdFeDJkSkJhbGtpQXR2TFdWQV83RWxtaTVoMjhJck1xR043WjRGNXYyTTFiTzVHTGE5dW5QTDJDcGlaR2w3Ui15NA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "LA RAZÓN.CO",
+   "fecha": "2026-11-23T13:41:22.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "El corredor férreo La Dorada–Chiriguaná asegura su cierre financiero por $2,01 billones",
+   "url": "https://ifmnoticias.com/economicas/el-corredor-ferreo-la-dorada-chiriguana-asegura-su-cierre-financiero-por-2-01-bi/",
+   "fuente": "ifmnoticias",
+   "fecha": "2026-11-22T15:45:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "“Es un sueño hecho realidad para el departamento”: gobernadora del Cesar sobre la concesión férrea La Dorada-Chiriguaná",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeDNEeFdWc3BNN2Z1VklBRElXbGhWTEg4dFpDQTJqTlNna195cXF6Zi04MkJqU1hPOHczeERDbmlaeExRQVhJWV9FZWJ2WDZ1SXdtVS1YRUo1RnRXQjYtbzVmd1FvbjlBNW9fMkpMTDRpWjN0dUtQbkdXRHdDLTZrc2ZwYnVva29OcFNzY2lOOWo?oc=5",
+   "fuente": "Radio Guatapurí",
+   "fecha": "2026-11-19T11:55:30.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Corredor férreo La Dorada-Chiriguaná logra cierre financiero por $ 2 billones",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVjcxMEdnM3ViTnQ1MWY3TTJGQXNHSWRrbVVmcGZBdENINmU0bGUwMWpQVDhyM3BhdjU4X3QwQlhmcDAyb3JPclJfQjNmaDRrV0kyOWU4MUtUVXBCdlNDTkRJMDlMVzRVQzhlV2l5ZlBoZzJGWkhab1p6T2lkamRCVk52bmFxeWxDcjZULU1Nb0E2cGxJR2djR3FENTZobGFyLWJXdnJGZFBZT1BEX0dfLUZpa2lIUG8?oc=5",
+   "fuente": "Minuto60",
+   "fecha": "2026-11-18T08:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Billonario espaldarazo al corredor férreo La Dorada - Chiriguaná",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXNqTElXUF9VczJaSXhuSnpfYjh6WkJHME8wNy1JekplOVkzQU80NzlaRlBXSzdxbG1XSVdSNE1ZNEJaRDhoangtN3BIdURNMFRZazMybnA0elJvNlFKQS1lbERYSHhDTzE2UG11WXpwTHJHUFlfd0pXMTNtUHNjWEZydFN6UHIyVGQzWA?oc=5",
+   "fuente": "Radio Guatapurí",
+   "fecha": "2026-11-18T08:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Proyecto férreo La Dorada–Chiriguaná asegura financiación por $2 billones",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ0U0dFVadHhIeDNETEp4RFRRTXpRcDhsd09lTVkzbF8wWFVTU19oeFNiV3Y1NlVPcWp4QjFEQUdhSHhiZDNuX09HRzBMc3RJRlAxcGZDWjI5cjRLSDQwS04xVVlGdnkxZ0lFNTY1aUZ1c2ZJWUlzdHBsdmJFOVhadGxrNjFtemF5am5wUjBtZllxQkJNZWVRc2JYSG9sczVpbldJTTVrNU93a3YzWUFqQzBnWnlzUDVuRjdKSTItVFI1QQ?oc=5",
+   "fuente": "Forbes Colombia",
+   "fecha": "2026-11-18T08:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Ciénaga y Santa Marta, entre las beneficiadas por la recuperación del tren La Dorada-Chiriguaná",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMXFoZEQ5LTR6emg0bnVocVhlNW0xd2hBWUtqTms4THA5bS1ET0hCdmR1aWZhV3lKUzhOcFJHaWVYT25aYlgxdmpQX0ZFTlkxekd4dXQwUDJEeDIxSmZNVENaUXVyMWpsdHpIQ3ZsVi1lS2tuOXN3SDM5dmQxd2RwenNZaTNrU2JnSzF4QlNGS2ZCQ1dTNnRmNm1ma0VWaWJxZXU0QTFHUXI2M0VkdldYNS1PNUFhVGdwcXlqMktBZ0ctZ0NoUFN6Q01ZOEhyZWF0cHVfSUV1ZGpibndSMWtRU0VKZ3c?oc=5",
+   "fuente": "Seguimiento.co",
+   "fecha": "2026-11-18T08:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "El emblemático proyecto férreo La Dorada-Chiriguaná logra su cierre financiero por 2,01 billones de pesos",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaEhJR3ZPTEZYc05RVHZxWTlXOWNhOGlVNF9fYk40ZXdlX0IxVTl6YjJGdHJmSHdKcXBSSlkwVzR2TldZSER6bjFhVXJFVjVRUmxiVF94SHRveTI3VkhsbnNzUlFOUklyOXRacnZ2UUpZbFA3b0hkbEhuMVUwQ3lJLXVydjMweldwZzUwcE94amhrM0VaZ1RGS1QxNFlhSW5ITXhkbzZGcmZJZzFSR2FzSHFxd25BdjJvNlhVdmNUSzc0Tmt5RGtBRTZ1a0tmOUx6TnpyMVVNMUNpb1l1bVctcGpub2VhUHZ00gHuAUFVX3lxTE9zLXUta2VaRlp0OVJRdjhBNllFTWhnQWxTX0ZpN1FRcnBRRmVlb0R6Y3NyeEpjNFNDeTl1cDB1Y2hIVjV0aTRQaGFGd1YwdHFReVZxS0pwcEpJdlB1OElybi0wOEJsUUlFSFpieHNhTEtxX05RRFVnQ1JTcm1jTXpQdDVkNGF5WF9lZXZQZXB3MlVrQ0VtTDJIbjlONkI2b1diRHNUNVI1alNXd1FkX1pjUHZKLWVEeEdsYjVXdFlFRE9WbUtySkFDOVFwR1FKRTJ2YmZOUHNxTzdyX2MyM3VlYTk1VjlNcUpmdWUwR3c?oc=5",
+   "fuente": "Revista Semana",
+   "fecha": "2026-11-18T08:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "FDN aporta $248.360 millones para modernizar el corredor férreo La Dorada, Chiriguaná",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOblZfMzRPTEFyLW0tc1p3MDcyVFZYYVp0enpRdkN2MXNXcUZHUnIyWXNndnlLZF9mQ3NfRnZkRHVBOXc2alpqeTBPWmxSTmFwZTMyZjdQdzE4elk1WVZsREJvbERlTW0tOVZwSS05QVByVFFrSGNZTm9iamZYaEMydURuX0pBWUhJT0xHcVUzdVhIMGczQ214X3BIcWZMMzNDYWZLOTczaEpVSWV1VDE4eFRkVllIbzJxaTJfSkRLRk03TmZtNWfSAcYBQVVfeXFMT1MydXlOOGltX2Y4MHdMWDk1eWhncnJ4dmNaQ195dE8wZmJrN1RVZ0xxNnFSTkNNV0xWcnZVOEc0eUtDbnBfOVMtVkk1b0J0ZDYya1hzMmNUdzUxMGRJVVQ0Y3pqbmN3bGZ6TlVDaUN1Sl82cDdtbHVneGsxR3RQaVgyUXN6dmRMMmFCa2I1ZnRGdXUwcGtVTzlnay1oODlMZ3pkeUVQY3gxUHVDY292cmdKSXloOW9XMUNXeGlMMV84MmVKbWZn?oc=5",
+   "fuente": "LaRepublica.co",
+   "fecha": "2026-11-18T08:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Estos son los cinco bancos que financian con $2,01 billones la APP del tren de carga La Dorada-Chiriguaná",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdFU0WFR3REJjUXRfU1FveTNZeTNVeVV1aG9WT0tRZGszNmEzcTdYNGlHUkVGUDFWOTlWZHRySVJUUFRqQnBuN2tlX3AyeXJmWV9mUEpnbDhTVkY0LTJIci1wS2syZ05CcXBRVm00a2lIWXQ3TGFzUDZKR2I3dzVTLXpkcXRpd0F2NWdqZDc0eDh2SFBJR0t1Q0JUVkI4bWd4TG1PWDNaN01yWEs1S1dOenBaakcxZEloUVBQQ2Q2QlBUVkIxaHA4NVQtQl9VY0tLZnl6bkZ5ZUE2UmlUZTBhX1p4cjVaaF9CZ00xVzZZZHAweUNz0gH6AUFVX3lxTE1fM1V2NV9RX0FydGQwRnkwVVdCeThRZjZZajVlUS1nVHgtNzNJa085TXU1YUlfU09rSDdsM2JWOFM5MllmUDZUWTV0Z29IMjFHNGlYU2xEX3JtV0F5MmtfQzRBNzhUUVNWazJuckt4cS1iV3ZQVTZHeDdDclZlLTA4cGxmNVdmdVFrS0ZWazdrczNaZTNSSjNZanpaZXBZRlFpWGFMcWRzYjBOc2pHR0NROXZtMG5jNElqY0RLSEpCTXNzSjZNYlgyX2QxRjNwVkotVUJ5Z3hUN0M4Y3pYU09jTE11OG04c3NqWi10cDNMaHVhNkdDeHoxWkE?oc=5",
+   "fuente": "Portafolio.co",
+   "fecha": "2026-11-17T08:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Del tren al Atlántico a la IA: quién pone el capital y quién gana",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdnJieWoxbEpMRTk3aHJUVEw4N3hQUDVpRjZmMmU2OUh1SkwxajY0T2NRX3lYRTdDOUptZldOdHdrMWpQczgxejE3YzFpdjhoaGZEN1lhSDFjdG9WR25EV0hFMGRkRDRPR3lvSWZwT2xuVk1POGx4RXBUTjI1bWZoeVlFcTRvWWV3eVVBdTk3UElneGoxSWc1UUJNZFBhTlJnUndoNnlSM3NsYzZUVlVENk5ua0Q1LVE?oc=5",
+   "fuente": "La Nación Costa Rica",
+   "fecha": "2026-11-13T08:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Proyecto férreo La Dorada - Barrancabermeja – Chiriguaná no tenía cierre financiero y le faltaban permisos",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXFqMzY2eHVjRjcyZ01iS1U5UGZsbU94Tm9UeXJ2dkh5SnJlWTVNSWhZbzAyWmMtd1lwekl3U2k4R1VJX2xLYXhGdWxPdWNEWTlPTEowaGRlUDVfeHA3MXN6eHZkTDU2Ylo5SlBzTGpkcWt3SVFPTTRpT1BhRUtYNmdMRW5RckpWQlBsa2ItZE9nUjlnYjJ3RndDMGcwT0hxYWVRN251aVEtTzB0N2VmeVdIY2VYZV9qS3lrNGVEOVF0dGhHX1E?oc=5",
+   "fuente": "El Frente",
+   "fecha": "2026-10-06T07:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "ANI destraba la operación férrea: acuerdo con Fenoco y $2,6 billones para La Dorada – Chiriguaná",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbUxESDloR21fR1hhUjIzUENCVmZydThodXZoOExVeWFlVmRhTWxPSzZXLXQyd05Gd0RmU0JvZUJOT08tWWg2aUZsU1JDVU5ybU9NMnZyb2RzaGhrWHMtLWtBSFRpalpqSUpuT1FFMVV2OE1NbUtCMlRKSTdBWDJuQmJkeFl3RG1UZDVRNV9MYmRreW1Xak11bnRGWENzbkNOUkJmY1ExT0xDd2ZKakZSYzVFdk5ab3hVeXpSbGVRdXc3WFM0eXBlRjVKQVVIcEZmcC1sbENYME0tOFHSAeABQVVfeXFMTlpaTWRUR3ZVbUJERzNyZFgwam0taFVkMko0bS1EVl8yR215Tmx6Skt6cjBaVjZFR1dPTTZVd2pqSmFJbTR0Q2wwTlRhMkI5V0liSGRPQW45Ujd5WWZDY0UtQkNFZ3dZczBVN0EwTU43NDJzM2Q4NllFbW9WbmMzT1BNUnVmVnRGdXVDUjRROENNWFBWNTU4SzJUa091SnZPc09CTUJ5YTM0alIxT19HQVpqdXJIanhJazdKT2lHUlhDR2w2VXo1MmJiTGhaeXhibmM0NVlfb2dMdDRvNWNUVXA?oc=5",
+   "fuente": "Portafolio.co",
+   "fecha": "2026-10-02T07:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Estos son los 10 municipios del Magdalena que se favorecerán con el ‘Tren Regional del Caribe’",
+   "url": "https://seguimiento.co/index.php/magdalena/estos-son-los-10-municipios-del-magdalena-que-se-favoreceran-con-el-tren-regional-del",
+   "fuente": "Seguimiento.co",
+   "fecha": "2022-07-25T08:48:00.000Z",
+   "imagen": ""
+  }
  ]
 }
