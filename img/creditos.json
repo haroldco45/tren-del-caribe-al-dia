@@ -70,5 +70,21 @@
   "autor": "Jdvillalobos",
   "licencia": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Pescado_frito-Ci%C3%A9naga,_Magdalena-20251206-WA0035.jpg"
+ },
+ {
+  "archivo": "img/tren.jpg",
+  "slot": "tren",
+  "titulo": "File:Estation de la Sabana.JPG",
+  "autor": "Nils Öberg",
+  "licencia": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Estation_de_la_Sabana.JPG"
+ },
+ {
+  "archivo": "img/puerto.jpg",
+  "slot": "puerto",
+  "titulo": "File:Dawn at the commercial port of Cartagena de Indias, Bolívar, Colombia.jpg",
+  "autor": "Reduvida3",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Dawn_at_the_commercial_port_of_Cartagena_de_Indias,_Bol%C3%ADvar,_Colombia.jpg"
  }
 ]
