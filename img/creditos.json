@@ -1,0 +1,90 @@
+[
+ {
+  "archivo": "img/tren.jpg",
+  "slot": "tren",
+  "titulo": "File:Construction of the railway between Puente de Boyacá and Samacá in Colombia, Ramblai Tunnel Bona, km 156 (c).jpg",
+  "autor": "Almacen and/or Linder, J. A. C. Froup de Boisemont, Menucourt, Courdimanche",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Construction_of_the_railway_between_Puente_de_Boyac%C3%A1_and_Samac%C3%A1_in_Colombia,_Ramblai_Tunnel_Bona,_km_156_(c).jpg"
+ },
+ {
+  "archivo": "img/tren2.jpg",
+  "slot": "tren2",
+  "titulo": "File:2019 Bogotá - Tren de la SAbana.jpg",
+  "autor": "Felipe Restrpo Acosta",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2019_Bogot%C3%A1_-_Tren_de_la_SAbana.jpg"
+ },
+ {
+  "archivo": "img/cartagena.jpg",
+  "slot": "cartagena",
+  "titulo": "File:Cartagena de Indias - Bocagrande.jpg",
+  "autor": "O--o",
+  "licencia": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cartagena_de_Indias_-_Bocagrande.jpg"
+ },
+ {
+  "archivo": "img/barranquilla.jpg",
+  "slot": "barranquilla",
+  "titulo": "File:Vista de la ciudad de Barranquilla desde el río Magdalena.jpg",
+  "autor": "Daveborge",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Vista_de_la_ciudad_de_Barranquilla_desde_el_r%C3%ADo_Magdalena.jpg"
+ },
+ {
+  "archivo": "img/santamarta.jpg",
+  "slot": "santamarta",
+  "titulo": "File:Bahía de Santa Marta vista desde chalupa.jpg",
+  "autor": "StellaInfante",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bah%C3%ADa_de_Santa_Marta_vista_desde_chalupa.jpg"
+ },
+ {
+  "archivo": "img/valledupar.jpg",
+  "slot": "valledupar",
+  "titulo": "File:Raining in Valledupar.jpg",
+  "autor": "--F3rn4nd0 06:17, 27 March 2007 (UTC)",
+  "licencia": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Raining_in_Valledupar.jpg"
+ },
+ {
+  "archivo": "img/riohacha.jpg",
+  "slot": "riohacha",
+  "titulo": "File:Muelle, Riohacha, La Guajira.jpg",
+  "autor": "Tanenhaus",
+  "licencia": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Muelle,_Riohacha,_La_Guajira.jpg"
+ },
+ {
+  "archivo": "img/monteria.jpg",
+  "slot": "monteria",
+  "titulo": "File:Planchones sobre el río Sinú..jpg",
+  "autor": "Vgallego66",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Planchones_sobre_el_r%C3%ADo_Sin%C3%BA..jpg"
+ },
+ {
+  "archivo": "img/chiriguana.jpg",
+  "slot": "chiriguana",
+  "titulo": "File:Parroquia Nuestra Señora del Rosario de Chiquinquirá - Chiriguaná.jpg",
+  "autor": "Zamircontreas",
+  "licencia": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Parroquia_Nuestra_Se%C3%B1ora_del_Rosario_de_Chiquinquir%C3%A1_-_Chiriguan%C3%A1.jpg"
+ },
+ {
+  "archivo": "img/puerto.jpg",
+  "slot": "puerto",
+  "titulo": "File:CFX en Esmeralda (19659175759).jpg",
+  "autor": "EL GUILLE!",
+  "licencia": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:CFX_en_Esmeralda_(19659175759).jpg"
+ },
+ {
+  "archivo": "img/cienaga.jpg",
+  "slot": "cienaga",
+  "titulo": "File:Pescado frito-Ciénaga, Magdalena-20251206-WA0035.jpg",
+  "autor": "Jdvillalobos",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Pescado_frito-Ci%C3%A9naga,_Magdalena-20251206-WA0035.jpg"
+ }
+]
