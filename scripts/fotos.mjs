@@ -1,6 +1,6 @@
 // Fotos reales de las ciudades y del tren, de Wikimedia Commons, con su crédito — Tren del Caribe al Día
 // Solo descarga las que faltan. Necesita sharp.
-import { readFile, writeFile, access } from 'node:fs/promises';
+import { readFile, writeFile, access, mkdir } from 'node:fs/promises';
 
 const UA = 'TrenDelCaribeAlDia/1.0 (https://github.com/haroldco45/tren-del-caribe-al-dia; app ciudadana de Vibras Positivas HM)';
 const SLOTS = [
@@ -32,6 +32,7 @@ async function commons(q) {
 async function main() {
   let sharp;
   try { sharp = (await import('sharp')).default; } catch { console.log('sin sharp: no bajo fotos'); return; }
+  await mkdir('img', { recursive: true });
   let creditos = [];
   try { creditos = JSON.parse(await readFile('img/creditos.json', 'utf8')); } catch {}
   const usados = new Set(creditos.map(c => c.titulo));
