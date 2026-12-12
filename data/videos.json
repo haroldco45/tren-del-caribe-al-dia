@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T08:32:12.870Z",
+ "actualizado": "2026-12-12T01:55:20.988Z",
  "items": [
   {
    "publicado": "2026-12-11T08:32:04.746Z",
@@ -9,6 +9,15 @@
    "hace": "hace 11 h",
    "duracion": "1:24",
    "visto": "2026-12-11T08:32:07.575Z"
+  },
+  {
+   "publicado": "2026-12-11T01:55:11.999Z",
+   "id": "jx-ixs1oFpQ",
+   "titulo": "Tren del Caribe",
+   "canal": "LindaVisión",
+   "hace": "hace 1 día",
+   "duracion": "0:11",
+   "visto": "2026-12-12T01:55:15.325Z"
   },
   {
    "publicado": "2026-12-10T16:49:12.966Z",
@@ -261,15 +270,6 @@
    "hace": "hace 2 días",
    "duracion": "12:11",
    "visto": "2026-11-30T20:45:04.210Z"
-  },
-  {
-   "publicado": "2026-11-28T20:45:03.457Z",
-   "id": "z3BJXaclntU",
-   "titulo": "De la Espriella anuncia avances para el tren del Caribe | EL TIEMPO",
-   "canal": "EL TIEMPO",
-   "hace": "hace 2 días",
-   "duracion": "1:43",
-   "visto": "2026-11-30T20:45:04.902Z"
   }
  ]
 }
