@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-13T06:51:35.214Z",
+ "actualizado": "2026-12-13T22:49:46.317Z",
  "items": [
+  {
+   "publicado": "2026-12-13T22:49:37.317Z",
+   "id": "_hqHecTL7Ho",
+   "titulo": "¿Qué pasó con los ferrocarriles colombianos? Historia, declive y reactivación",
+   "canal": "Viaje alrededor del mundo",
+   "hace": "hace 8 h",
+   "duracion": "7:59",
+   "visto": "2026-12-13T22:49:43.549Z"
+  },
+  {
+   "publicado": "2026-12-12T22:49:37.317Z",
+   "id": "-8ZCGqoi9nU",
+   "titulo": "La verdad detrás del Tren del Caribe",
+   "canal": "Bitácora Nómada",
+   "hace": "hace 1 día",
+   "duracion": "8:28",
+   "visto": "2026-12-13T22:49:44.932Z"
+  },
   {
    "publicado": "2026-12-12T16:51:33.901Z",
    "id": "sDCyEdBSkXU",
@@ -137,6 +155,60 @@
    "visto": "2026-12-02T07:17:15.175Z"
   },
   {
+   "publicado": "2026-11-29T22:49:37.317Z",
+   "id": "HRdVP4gnZCM",
+   "titulo": "¡El Tren del Caribe Vuelve a Tomar Fuerza! Así Es el Plan para Conectar 5 Departamentos de Colombia",
+   "canal": "Delta Arquitectura",
+   "hace": "hace 2 sem.",
+   "duracion": "12:11",
+   "visto": "2026-12-13T22:49:37.907Z"
+  },
+  {
+   "publicado": "2026-11-29T22:49:37.317Z",
+   "id": "z3BJXaclntU",
+   "titulo": "De la Espriella anuncia avances para el tren del Caribe | EL TIEMPO",
+   "canal": "EL TIEMPO",
+   "hace": "hace 2 sem.",
+   "duracion": "1:43",
+   "visto": "2026-12-13T22:49:38.561Z"
+  },
+  {
+   "publicado": "2026-11-29T22:49:37.317Z",
+   "id": "MPTc1BNUUE8",
+   "titulo": "Gobierno Nacional le apuesta al proyecto de interconexión multimodal Tren Caribe",
+   "canal": "El Explorador Del Caribe ",
+   "hace": "hace 2 sem.",
+   "duracion": "4:12",
+   "visto": "2026-12-13T22:49:38.561Z"
+  },
+  {
+   "publicado": "2026-11-29T22:49:37.317Z",
+   "id": "ki1jNhkv4rw",
+   "titulo": "¿De Cartagena a Santa Marta en tren pasando por Barranquilla? La propuesta de Estefanel Gutiérrez",
+   "canal": "Canta Vallenato",
+   "hace": "hace 2 sem.",
+   "duracion": "1:34",
+   "visto": "2026-12-13T22:49:38.561Z"
+  },
+  {
+   "publicado": "2026-11-29T22:49:37.317Z",
+   "id": "ySNWAnRlBW4",
+   "titulo": "De La Espriella y Elsa Noguera anuncian estudio de factibilidad del tren Cercanías del Caribe",
+   "canal": "Portal de Opinión",
+   "hace": "hace 2 sem.",
+   "duracion": "1:09",
+   "visto": "2026-12-13T22:49:38.561Z"
+  },
+  {
+   "publicado": "2026-11-29T22:49:37.317Z",
+   "id": "Mdd8gljBSuc",
+   "titulo": "Así se construyen en Colombia 39,6 km de tren eléctrico para llevar el Regiotram hasta Bogotá",
+   "canal": "Atlas de Megaobras",
+   "hace": "hace 2 sem.",
+   "duracion": "31:24",
+   "visto": "2026-12-13T22:49:42.055Z"
+  },
+  {
    "publicado": "2026-11-29T20:45:03.457Z",
    "id": "9BB4SNTLWl0",
    "titulo": "Tren del Caribe: estudio de factibilidad en 12 meses",
@@ -198,78 +270,6 @@
    "hace": "hace 2 días",
    "duracion": "0:47",
    "visto": "2026-12-01T09:36:00.411Z"
-  },
-  {
-   "publicado": "2026-11-29T09:35:59.070Z",
-   "id": "f00LJoO1OZM",
-   "titulo": "¡ABELARDO ORDENA YA EL TREN DEL CARIBE: NADA DE «TRENES INTERGALÁCTICOS»! #Shorts",
-   "canal": "Medellín_Sin_Izquierda",
-   "hace": "hace 2 días",
-   "duracion": "0:47",
-   "visto": "2026-12-01T09:36:00.412Z"
-  },
-  {
-   "publicado": "2026-11-29T09:35:59.070Z",
-   "id": "n2mF_--vzd8",
-   "titulo": "Gobierno ordena estudios del Tren del Caribe en máximo 12 meses",
-   "canal": "Noticias Coopercom",
-   "hace": "hace 2 días",
-   "duracion": "2:03",
-   "visto": "2026-12-01T09:36:01.004Z"
-  },
-  {
-   "publicado": "2026-11-29T09:35:59.070Z",
-   "id": "SgkeTASXxa4",
-   "titulo": "¡ABELARDO ORDENA YA EL TREN DEL CARIBE: NADA DE «TRENES INTERGALÁCTICOS»! #Shorts",
-   "canal": "Medellín_Derecha",
-   "hace": "hace 2 días",
-   "duracion": "0:47",
-   "visto": "2026-12-01T09:36:01.581Z"
-  },
-  {
-   "publicado": "2026-11-29T09:35:59.070Z",
-   "id": "Baf713JJN84",
-   "titulo": "🚨 ¡ORDENAN ESTUDIOS DEL TREN DEL CARIBE! Proyecto conectaría ciudades clave con extensión a Montería",
-   "canal": "EL RADAR DIARIO DIGITAL En el sitio de la noticia",
-   "hace": "hace 2 días",
-   "duracion": "1:29",
-   "visto": "2026-12-01T09:36:03.262Z"
-  },
-  {
-   "publicado": "2026-11-29T09:35:59.070Z",
-   "id": "xjQ-tlWbn0M",
-   "titulo": "¡ABELARDO ORDENA YA EL TREN DEL CARIBE: NADA DE «TRENES INTERGALÁCTICOS»! #Shorts",
-   "canal": "Oposición_Col",
-   "hace": "hace 2 días",
-   "duracion": "0:47",
-   "visto": "2026-12-01T09:36:03.262Z"
-  },
-  {
-   "publicado": "2026-11-29T09:35:59.070Z",
-   "id": "Vv2Nm8bkrZE",
-   "titulo": "¡Montería se sube al Tren del Caribe! De La Espriella escucha a Hugo Kerguelén",
-   "canal": "Sombrero Vueltiao",
-   "hace": "hace 2 días",
-   "duracion": "1:00",
-   "visto": "2026-12-01T09:36:07.140Z"
-  },
-  {
-   "publicado": "2026-11-29T07:17:12.173Z",
-   "id": "i9biyXRtnyM",
-   "titulo": "TREN DEL CARIBE EN COLOMBIA CONECTARÁ SANTA MARTA, BARRANQUILLA Y CARTAGENA MEGAPROYECTO HISTÓRICO",
-   "canal": "Leo Cepeda Elambito",
-   "hace": "hace 3 días",
-   "duracion": "0:35",
-   "visto": "2026-12-02T07:17:13.363Z"
-  },
-  {
-   "publicado": "2026-11-29T07:17:12.173Z",
-   "id": "GbwgOkmeIMI",
-   "titulo": "Ordenan estudios en 12 meses para el Tren del Caribe en Colombia",
-   "canal": "¡Qué gononews, papi!",
-   "hace": "hace 3 días",
-   "duracion": "0:18",
-   "visto": "2026-12-02T07:17:15.175Z"
   }
  ]
 }
