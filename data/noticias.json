@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T16:51:33.828Z",
+ "actualizado": "2026-12-13T06:51:26.862Z",
  "items": [
   {
    "titulo": "El Tren, el aeropuerto y la integración de la Región Caribe",
@@ -955,10 +955,26 @@
    "_intentado": true
   },
   {
+   "titulo": "Colombia tendrá un nuevo puerto en el Caribe que unirá el mar con el tren",
+   "url": "https://cambiocolombia.com/pais/articulo/2026/4/colombia-tendra-nuevo-puerto-caribe-unira-mar-trenes",
+   "fuente": "cambiocolombia",
+   "fecha": "2026-04-12T11:57:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
    "titulo": "Estos son los 10 municipios del Magdalena que se favorecerán con el ‘Tren Regional del Caribe’",
    "url": "https://seguimiento.co/index.php/magdalena/estos-son-los-10-municipios-del-magdalena-que-se-favoreceran-con-el-tren-regional-del",
    "fuente": "Seguimiento.co",
    "fecha": "2022-07-25T08:48:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Corredor férreo entre Santa Marta y Chiriguaná movilizó 35.5 millones de toneladas de carbón en el 2020",
+   "url": "https://seguimiento.co/index.php/la-samaria/corredor-ferreo-entre-santa-marta-y-chiriguana-movilizo-355-millones-de-toneladas-de",
+   "fuente": "Seguimiento.co",
+   "fecha": "2021-01-22T09:16:00.000Z",
    "imagen": "",
    "_intentado": true
   }
