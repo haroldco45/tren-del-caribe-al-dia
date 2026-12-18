@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T21:11:31.528Z",
+ "actualizado": "2026-12-18T01:00:17.181Z",
  "items": [
   {
    "publicado": "2026-12-17T21:11:22.585Z",
@@ -108,6 +108,33 @@
    "hace": "hace 3 h",
    "duracion": "12:34",
    "visto": "2026-12-05T22:00:31.836Z"
+  },
+  {
+   "publicado": "2026-12-04T01:00:09.167Z",
+   "id": "NWwRRYVjs9A",
+   "titulo": "Tren del Caribe: un año de plazo para los estudios #Shorts",
+   "canal": "Noticolombia",
+   "hace": "hace 2 sem.",
+   "duracion": "0:41",
+   "visto": "2026-12-18T01:00:10.279Z"
+  },
+  {
+   "publicado": "2026-12-04T01:00:09.167Z",
+   "id": "FO4CuUN11Rg",
+   "titulo": "#Nacional || Estudios definirán la viabilidad del Tren del Caribe",
+   "canal": "Canal CNC Córdoba",
+   "hace": "hace 2 sem.",
+   "duracion": "3:34",
+   "visto": "2026-12-18T01:00:10.279Z"
+  },
+  {
+   "publicado": "2026-12-04T01:00:09.167Z",
+   "id": "pFJ6xam5AGI",
+   "titulo": "¡Colombia podría tener un gran tren que conecte seis capitales del Caribe!",
+   "canal": "Raíces Del Todo",
+   "hace": "hace 2 sem.",
+   "duracion": "0:59",
+   "visto": "2026-12-18T01:00:10.279Z"
   },
   {
    "publicado": "2026-12-03T21:11:22.585Z",
@@ -243,33 +270,6 @@
    "hace": "hace 2 sem.",
    "duracion": "1:39",
    "visto": "2026-12-16T22:46:23.838Z"
-  },
-  {
-   "publicado": "2026-12-02T22:46:20.860Z",
-   "id": "A65DWNv7qVw",
-   "titulo": "¿El Caribe en tren? Lo que ordenó De la Espriella (y lo que falta) #shorts",
-   "canal": "El Porqué Colombia",
-   "hace": "hace 2 sem.",
-   "duracion": "1:59",
-   "visto": "2026-12-16T22:46:24.518Z"
-  },
-  {
-   "publicado": "2026-12-02T22:46:20.860Z",
-   "id": "n2mF_--vzd8",
-   "titulo": "Gobierno ordena estudios del Tren del Caribe en máximo 12 meses",
-   "canal": "Noticias Coopercom",
-   "hace": "hace 2 sem.",
-   "duracion": "2:03",
-   "visto": "2026-12-16T22:46:24.518Z"
-  },
-  {
-   "publicado": "2026-12-02T15:21:53.669Z",
-   "id": "HRdVP4gnZCM",
-   "titulo": "¡El Tren del Caribe Vuelve a Tomar Fuerza! Así Es el Plan para Conectar 5 Departamentos de Colombia",
-   "canal": "Delta Arquitectura",
-   "hace": "hace 2 sem.",
-   "duracion": "12:11",
-   "visto": "2026-12-16T15:21:54.296Z"
   }
  ]
 }
