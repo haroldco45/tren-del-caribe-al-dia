@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T06:32:40.622Z",
+ "actualizado": "2026-12-18T13:23:11.018Z",
  "items": [
   {
    "publicado": "2026-12-17T21:11:22.585Z",
@@ -128,6 +128,60 @@
    "visto": "2026-12-05T22:00:31.836Z"
   },
   {
+   "publicado": "2026-12-04T13:23:02.646Z",
+   "id": "hU_UoPOYdrM",
+   "titulo": "Anuncian estudios para tren de cercanías del Caribe en Congreso de Infraestructura | Canal 1",
+   "canal": "Canal 1",
+   "hace": "hace 2 sem.",
+   "duracion": "13:27",
+   "visto": "2026-12-18T13:23:03.267Z"
+  },
+  {
+   "publicado": "2026-12-04T13:23:02.646Z",
+   "id": "NxvW5HwW9Q4",
+   "titulo": "¡ABELARDO ORDENA YA EL TREN DEL CARIBE: NADA DE «TRENES INTERGALÁCTICOS»! #Shorts",
+   "canal": "Así Está_Colombia ",
+   "hace": "hace 2 sem.",
+   "duracion": "0:47",
+   "visto": "2026-12-18T13:23:03.909Z"
+  },
+  {
+   "publicado": "2026-12-04T13:23:02.646Z",
+   "id": "9BB4SNTLWl0",
+   "titulo": "Tren del Caribe: estudio de factibilidad en 12 meses",
+   "canal": "Priradiotv1   ",
+   "hace": "hace 2 sem.",
+   "duracion": "1:58",
+   "visto": "2026-12-18T13:23:03.909Z"
+  },
+  {
+   "publicado": "2026-12-04T13:23:02.646Z",
+   "id": "copCfDBRa-g",
+   "titulo": "Elsa Noguera anuncia estructuración del Tren de Cercanías del Caribe con la FDN | #shorts EL TIEMPO",
+   "canal": "EL TIEMPO",
+   "hace": "hace 2 sem.",
+   "duracion": "1:39",
+   "visto": "2026-12-18T13:23:05.172Z"
+  },
+  {
+   "publicado": "2026-12-04T13:23:02.646Z",
+   "id": "ySNWAnRlBW4",
+   "titulo": "De La Espriella y Elsa Noguera anuncian estudio de factibilidad del tren Cercanías del Caribe",
+   "canal": "Portal de Opinión",
+   "hace": "hace 2 sem.",
+   "duracion": "1:09",
+   "visto": "2026-12-18T13:23:05.172Z"
+  },
+  {
+   "publicado": "2026-12-04T13:23:02.646Z",
+   "id": "vfaEnUnrdmw",
+   "titulo": "Probé el ÚNICO TREN TURÍSTICO de COLOMBIA",
+   "canal": "Pilincho Vlogs",
+   "hace": "hace 2 sem.",
+   "duracion": "19:24",
+   "visto": "2026-12-18T13:23:06.854Z"
+  },
+  {
    "publicado": "2026-12-04T06:32:32.643Z",
    "id": "HRdVP4gnZCM",
    "titulo": "¡El Tren del Caribe Vuelve a Tomar Fuerza! Así Es el Plan para Conectar 5 Departamentos de Colombia",
@@ -216,60 +270,6 @@
    "hace": "hace 2 sem.",
    "duracion": "0:47",
    "visto": "2026-12-17T21:11:25.301Z"
-  },
-  {
-   "publicado": "2026-12-03T16:56:32.608Z",
-   "id": "xjQ-tlWbn0M",
-   "titulo": "¡ABELARDO ORDENA YA EL TREN DEL CARIBE: NADA DE «TRENES INTERGALÁCTICOS»! #Shorts",
-   "canal": "Oposición_Col",
-   "hace": "hace 2 sem.",
-   "duracion": "0:47",
-   "visto": "2026-12-17T16:56:35.188Z"
-  },
-  {
-   "publicado": "2026-12-03T16:56:32.608Z",
-   "id": "Baf713JJN84",
-   "titulo": "🚨 ¡ORDENAN ESTUDIOS DEL TREN DEL CARIBE! Proyecto conectaría ciudades clave con extensión a Montería",
-   "canal": "EL RADAR DIARIO DIGITAL En el sitio de la noticia",
-   "hace": "hace 2 sem.",
-   "duracion": "1:29",
-   "visto": "2026-12-17T16:56:37.131Z"
-  },
-  {
-   "publicado": "2026-12-03T16:49:12.966Z",
-   "id": "Fd2_FlZ0gtE",
-   "titulo": "Inyección de $800 mil acerca el tren al Caribe y Zona Norte",
-   "canal": "Trece Noticias  ",
-   "hace": "hace 7 días",
-   "duracion": "1:52",
-   "visto": "2026-12-10T16:49:13.656Z"
-  },
-  {
-   "publicado": "2026-12-03T10:33:20.839Z",
-   "id": "z3BJXaclntU",
-   "titulo": "De la Espriella anuncia avances para el tren del Caribe | EL TIEMPO",
-   "canal": "EL TIEMPO",
-   "hace": "hace 2 sem.",
-   "duracion": "1:43",
-   "visto": "2026-12-17T10:33:22.104Z"
-  },
-  {
-   "publicado": "2026-12-03T10:33:20.839Z",
-   "id": "O6cvm7qRRhA",
-   "titulo": "El Tren del Caribe será una realidad 💥",
-   "canal": "Quilla Al Día",
-   "hace": "hace 2 sem.",
-   "duracion": "1:04",
-   "visto": "2026-12-17T10:33:25.098Z"
-  },
-  {
-   "publicado": "2026-12-03T03:14:18.268Z",
-   "id": "MPTc1BNUUE8",
-   "titulo": "Gobierno Nacional le apuesta al proyecto de interconexión multimodal Tren Caribe",
-   "canal": "El Explorador Del Caribe ",
-   "hace": "hace 2 sem.",
-   "duracion": "4:12",
-   "visto": "2026-12-17T03:14:19.576Z"
   }
  ]
 }
