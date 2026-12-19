@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-19T17:54:57.428Z",
+ "actualizado": "2026-12-19T21:13:43.419Z",
  "items": [
+  {
+   "publicado": "2026-12-19T21:13:35.033Z",
+   "id": "i8S3zieczMw",
+   "titulo": "El Tren de Córdoba Va Más Lento Que Hace 5 Años",
+   "canal": "Juan Testa",
+   "hace": "hace 1 h",
+   "duracion": "8:02",
+   "visto": "2026-12-19T21:13:43.419Z"
+  },
   {
    "publicado": "2026-12-19T17:54:47.564Z",
    "id": "r-ZvNDH4O9Y",
@@ -155,6 +164,33 @@
    "visto": "2026-12-05T22:00:31.836Z"
   },
   {
+   "publicado": "2026-12-05T21:13:35.033Z",
+   "id": "FO4CuUN11Rg",
+   "titulo": "#Nacional || Estudios definirán la viabilidad del Tren del Caribe",
+   "canal": "Canal CNC Córdoba",
+   "hace": "hace 2 sem.",
+   "duracion": "3:34",
+   "visto": "2026-12-19T21:13:35.813Z"
+  },
+  {
+   "publicado": "2026-12-05T21:13:35.033Z",
+   "id": "A65DWNv7qVw",
+   "titulo": "¿El Caribe en tren? Lo que ordenó De la Espriella (y lo que falta) #shorts",
+   "canal": "El Porqué Colombia",
+   "hace": "hace 2 sem.",
+   "duracion": "1:59",
+   "visto": "2026-12-19T21:13:38.377Z"
+  },
+  {
+   "publicado": "2026-12-05T21:13:35.033Z",
+   "id": "vfaEnUnrdmw",
+   "titulo": "Probé el ÚNICO TREN TURÍSTICO de COLOMBIA",
+   "canal": "Pilincho Vlogs",
+   "hace": "hace 2 sem.",
+   "duracion": "19:24",
+   "visto": "2026-12-19T21:13:39.707Z"
+  },
+  {
    "publicado": "2026-12-05T17:54:47.564Z",
    "id": "NWwRRYVjs9A",
    "titulo": "Tren del Caribe: un año de plazo para los estudios #Shorts",
@@ -234,42 +270,6 @@
    "hace": "hace 2 sem.",
    "duracion": "0:47",
    "visto": "2026-12-19T07:00:20.126Z"
-  },
-  {
-   "publicado": "2026-12-05T07:00:19.044Z",
-   "id": "copCfDBRa-g",
-   "titulo": "Elsa Noguera anuncia estructuración del Tren de Cercanías del Caribe con la FDN | #shorts EL TIEMPO",
-   "canal": "EL TIEMPO",
-   "hace": "hace 2 sem.",
-   "duracion": "1:39",
-   "visto": "2026-12-19T07:00:21.303Z"
-  },
-  {
-   "publicado": "2026-12-05T07:00:19.044Z",
-   "id": "O6cvm7qRRhA",
-   "titulo": "El Tren del Caribe será una realidad 💥",
-   "canal": "Quilla Al Día",
-   "hace": "hace 2 sem.",
-   "duracion": "1:04",
-   "visto": "2026-12-19T07:00:23.417Z"
-  },
-  {
-   "publicado": "2026-12-05T01:41:16.891Z",
-   "id": "Fd2_FlZ0gtE",
-   "titulo": "Inyección de $800 mil acerca el tren al Caribe y Zona Norte",
-   "canal": "Trece Noticias  ",
-   "hace": "hace 2 sem.",
-   "duracion": "1:52",
-   "visto": "2026-12-19T01:41:17.579Z"
-  },
-  {
-   "publicado": "2026-12-05T01:41:16.891Z",
-   "id": "xdGPZB8IT6I",
-   "titulo": "El Caribe colombiano podría viajar en tren por cinco ciudades #petro #colombia #trendelcaribe",
-   "canal": "Kari Informa ",
-   "hace": "hace 2 sem.",
-   "duracion": "0:27",
-   "visto": "2026-12-19T01:41:19.559Z"
   }
  ]
 }
