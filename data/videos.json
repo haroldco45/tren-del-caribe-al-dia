@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T11:43:41.200Z",
+ "actualizado": "2026-12-29T19:55:07.341Z",
  "items": [
   {
    "publicado": "2026-12-28T11:43:32.947Z",
@@ -36,6 +36,15 @@
    "hace": "hace 5 h",
    "duracion": "1:01",
    "visto": "2026-12-27T02:53:14.810Z"
+  },
+  {
+   "publicado": "2026-12-26T19:54:59.289Z",
+   "id": "iWiLswZgOzw",
+   "titulo": "Tren de las Sierras: Córdoba a Capilla del Monte - La joya oculta de las sierras - Me encuentro un👽",
+   "canal": "Charly XP",
+   "hace": "hace 3 días",
+   "duracion": "15:17",
+   "visto": "2026-12-29T19:55:07.341Z"
   },
   {
    "publicado": "2026-12-26T19:42:32.742Z",
@@ -182,6 +191,15 @@
    "visto": "2026-12-22T02:07:38.145Z"
   },
   {
+   "publicado": "2026-12-15T19:54:59.289Z",
+   "id": "idlBvFOo1is",
+   "titulo": "Por qué en Colombia no hay tren de Bogotá a Medellín",
+   "canal": "Geografía Incómoda",
+   "hace": "hace 2 sem.",
+   "duracion": "11:55",
+   "visto": "2026-12-29T19:55:03.513Z"
+  },
+  {
    "publicado": "2026-12-15T08:38:08.707Z",
    "id": "hXDrzcwO51A",
    "titulo": "Tren del Caribe y Canal del Dique: lo que dejó el Congreso Nacional de Infraestructura",
@@ -252,24 +270,6 @@
    "hace": "hace 11 h",
    "duracion": "1:24",
    "visto": "2026-12-11T08:32:07.575Z"
-  },
-  {
-   "publicado": "2026-12-11T01:55:11.999Z",
-   "id": "jx-ixs1oFpQ",
-   "titulo": "Tren del Caribe",
-   "canal": "LindaVisión",
-   "hace": "hace 1 día",
-   "duracion": "0:11",
-   "visto": "2026-12-12T01:55:15.325Z"
-  },
-  {
-   "publicado": "2026-12-10T16:49:12.966Z",
-   "id": "cXjRA-OVlO4",
-   "titulo": "Antigua Estación del Tren en Colombia🚂",
-   "canal": "EL PLAN DE HERNAN",
-   "hace": "hace 23 h",
-   "duracion": "1:29:11",
-   "visto": "2026-12-10T16:49:19.764Z"
   }
  ]
 }
