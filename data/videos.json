@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T01:19:26.489Z",
+ "actualizado": "2026-12-30T08:39:53.280Z",
  "items": [
   {
    "publicado": "2026-12-28T11:43:32.947Z",
@@ -155,6 +155,15 @@
    "visto": "2026-12-18T06:32:39.386Z"
   },
   {
+   "publicado": "2026-12-16T08:39:44.943Z",
+   "id": "h5IHVnFpLWY",
+   "titulo": "Vuelve el tren a Colombia: CAF aporta $568.999 millones",
+   "canal": "NOTICIAS AL MINUTO",
+   "hace": "hace 2 sem.",
+   "duracion": "1:24",
+   "visto": "2026-12-30T08:39:49.063Z"
+  },
+  {
    "publicado": "2026-12-16T06:32:32.643Z",
    "id": "pCeAxXCLoq0",
    "titulo": "El tren fantasma de Colombia: leyendas y tragedias de los rieles olvidados",
@@ -261,15 +270,6 @@
    "hace": "hace 7 días",
    "duracion": "6:59",
    "visto": "2026-12-19T01:41:17.579Z"
-  },
-  {
-   "publicado": "2026-12-11T21:32:38.585Z",
-   "id": "EBbyPmrg1zg",
-   "titulo": "¿Por qué el tren en Colombia solo lleva carbón?",
-   "canal": "IngeCol",
-   "hace": "hace 13 días",
-   "duracion": "11:53",
-   "visto": "2026-12-24T21:32:45.588Z"
   }
  ]
 }
