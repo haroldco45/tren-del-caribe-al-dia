@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T19:55:07.341Z",
+ "actualizado": "2026-12-30T01:19:26.489Z",
  "items": [
   {
    "publicado": "2026-12-28T11:43:32.947Z",
@@ -191,6 +191,15 @@
    "visto": "2026-12-22T02:07:38.145Z"
   },
   {
+   "publicado": "2026-12-16T01:19:17.808Z",
+   "id": "jx-ixs1oFpQ",
+   "titulo": "Tren del Caribe",
+   "canal": "LindaVisión",
+   "hace": "hace 2 sem.",
+   "duracion": "0:11",
+   "visto": "2026-12-30T01:19:18.455Z"
+  },
+  {
    "publicado": "2026-12-15T19:54:59.289Z",
    "id": "idlBvFOo1is",
    "titulo": "Por qué en Colombia no hay tren de Bogotá a Medellín",
@@ -261,15 +270,6 @@
    "hace": "hace 13 días",
    "duracion": "11:53",
    "visto": "2026-12-24T21:32:45.588Z"
-  },
-  {
-   "publicado": "2026-12-11T08:32:04.746Z",
-   "id": "h5IHVnFpLWY",
-   "titulo": "Vuelve el tren a Colombia: CAF aporta $568.999 millones",
-   "canal": "NOTICIAS AL MINUTO",
-   "hace": "hace 11 h",
-   "duracion": "1:24",
-   "visto": "2026-12-11T08:32:07.575Z"
   }
  ]
 }
