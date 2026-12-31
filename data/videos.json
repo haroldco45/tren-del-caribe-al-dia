@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-31T10:46:35.127Z",
+ "actualizado": "2026-12-31T18:41:40.552Z",
  "items": [
+  {
+   "publicado": "2026-12-30T18:41:31.240Z",
+   "id": "cYuaSxC7kXE",
+   "titulo": "El Colombiano y el tren: ¿cambió la obra o el presidente?",
+   "canal": "Lina Cardenas",
+   "hace": "hace 1 día",
+   "duracion": "0:43",
+   "visto": "2026-12-31T18:41:36.170Z"
+  },
   {
    "publicado": "2026-12-30T10:46:27.089Z",
    "id": "ShTyLJvggwU",
@@ -173,6 +182,15 @@
    "visto": "2026-12-17T21:11:23.397Z"
   },
   {
+   "publicado": "2026-12-17T18:41:31.240Z",
+   "id": "-8ZCGqoi9nU",
+   "titulo": "La verdad detrás del Tren del Caribe",
+   "canal": "Bitácora Nómada",
+   "hace": "hace 2 sem.",
+   "duracion": "8:28",
+   "visto": "2026-12-31T18:41:32.021Z"
+  },
+  {
    "publicado": "2026-12-17T06:32:32.643Z",
    "id": "gTWT0zmCmHk",
    "titulo": "Mapa De Tren Central Trenes De Cercanía En Proyecto 2016-2019 (2)",
@@ -252,24 +270,6 @@
    "hace": "hace 13 h",
    "duracion": "34:12",
    "visto": "2026-12-15T08:38:16.268Z"
-  },
-  {
-   "publicado": "2026-12-14T17:54:47.564Z",
-   "id": "UQDlNKupVFs",
-   "titulo": "PASEO TREN NAVIDEÑO POR LA SABANA | Vecinos de Lagos de Córdoba, Bogotá",
-   "canal": "Hernando Buendia Ortiz",
-   "hace": "hace 5 días",
-   "duracion": "26:23",
-   "visto": "2026-12-19T17:54:57.427Z"
-  },
-  {
-   "publicado": "2026-12-13T22:49:37.317Z",
-   "id": "_hqHecTL7Ho",
-   "titulo": "¿Qué pasó con los ferrocarriles colombianos? Historia, declive y reactivación",
-   "canal": "Viaje alrededor del mundo",
-   "hace": "hace 8 h",
-   "duracion": "7:59",
-   "visto": "2026-12-13T22:49:43.549Z"
   }
  ]
 }
