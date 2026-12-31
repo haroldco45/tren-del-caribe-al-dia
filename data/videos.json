@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-31T03:05:31.630Z",
+ "actualizado": "2026-12-31T10:46:35.127Z",
  "items": [
+  {
+   "publicado": "2026-12-30T10:46:27.089Z",
+   "id": "ShTyLJvggwU",
+   "titulo": "La vida real en los trenes de Colombia antes de 1992",
+   "canal": "Santiago Velasco",
+   "hace": "hace 1 día",
+   "duracion": "1:03:20",
+   "visto": "2026-12-31T10:46:31.327Z"
+  },
   {
    "publicado": "2026-12-28T11:43:32.947Z",
    "id": "aNC_k5J3r_E",
@@ -54,6 +63,15 @@
    "hace": "hace 20 h",
    "duracion": "9:37",
    "visto": "2026-12-26T19:42:33.512Z"
+  },
+  {
+   "publicado": "2026-12-26T10:46:27.089Z",
+   "id": "cNCWrQQY1Aw",
+   "titulo": "Cuando Colombia construía ferrocarriles",
+   "canal": "Colombia la Grande",
+   "hace": "hace 5 días",
+   "duracion": "0:11",
+   "visto": "2026-12-31T10:46:33.946Z"
   },
   {
    "publicado": "2026-12-24T01:46:28.146Z",
@@ -252,24 +270,6 @@
    "hace": "hace 8 h",
    "duracion": "7:59",
    "visto": "2026-12-13T22:49:43.549Z"
-  },
-  {
-   "publicado": "2026-12-12T22:49:37.317Z",
-   "id": "-8ZCGqoi9nU",
-   "titulo": "La verdad detrás del Tren del Caribe",
-   "canal": "Bitácora Nómada",
-   "hace": "hace 1 día",
-   "duracion": "8:28",
-   "visto": "2026-12-13T22:49:44.932Z"
-  },
-  {
-   "publicado": "2026-12-12T16:51:33.901Z",
-   "id": "sDCyEdBSkXU",
-   "titulo": "Metro Linea A - Viaje de Universidad a Caribe en Tren CAF N⁰ 73 Con publicidad de Manzana Postobon ",
-   "canal": "J3r0n1m0_75",
-   "hace": "hace 15 h",
-   "duracion": "3:20",
-   "visto": "2026-12-12T16:51:34.640Z"
   }
  ]
 }
